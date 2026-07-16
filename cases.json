@@ -1,0 +1,940 @@
+[
+  {
+    "id": "nyc-ai-recruiting",
+    "city": "New York",
+    "country": "USA",
+    "coordinates": [40.7128, -74.006],
+    "category": "ki_bias",
+    "theme": "KI-Bias & Arbeit",
+    "markerColor": "#6ee7ff",
+    "shortTitle": "KI im Recruiting und Bias-Audits",
+    "subtitle": "Automatisierte Bewerbungsentscheidungen sollen fairer werden – aber reicht Transparenz?",
+    "story": "Ein Unternehmen nutzt ein automatisiertes Tool, um Bewerberinnen und Bewerber vorzusortieren. Für die Betroffenen ist kaum sichtbar, ob ein Mensch oder ein System über Chancen entscheidet. New York City reagierte mit Local Law 144: Bestimmte automatisierte Entscheidungstools im Arbeitskontext müssen ein Bias-Audit durchlaufen und Informationen öffentlich machen.",
+    "background": "New York Citys Local Law 144 reguliert sogenannte Automated Employment Decision Tools im Kontext von Einstellung und Beförderung. Seit 2023 sind unter anderem jährliche Bias-Audits und bestimmte Bekanntmachungen vorgesehen, wenn solche Tools eingesetzt werden. Forschende kritisieren aber, dass Audit-Regeln, Definitionen und praktische Durchsetzung begrenzt sein können.",
+    "ethicalProblem": "Wenn Algorithmen Lebensläufe bewerten, können frühere Ungleichheiten in Daten fortgeschrieben werden. Gleichzeitig wirkt ein Score objektiv, obwohl er soziale Vorannahmen enthalten kann.",
+    "whatWouldBeFair": "Fair wäre ein System, bei dem Bewerberinnen und Bewerber wissen, wann KI eingesetzt wird, welche Kriterien zählen, wie sie widersprechen können und wer für Fehler verantwortlich ist.",
+    "stakeholders": ["Bewerber:innen", "Arbeitgeber", "HR-Abteilungen", "Softwareanbieter", "Stadtverwaltung", "Antidiskriminierungsstellen"],
+    "values": ["Fairness", "Transparenz", "Chancengleichheit", "Verantwortlichkeit", "Privatsphäre"],
+    "perspectives": {
+      "Betroffene Person": "Ich möchte nicht wegen eines undurchsichtigen Scores aussortiert werden. Ich brauche eine verständliche Begründung und eine echte Möglichkeit, eine Entscheidung anzufechten.",
+      "Unternehmen": "Automatisierte Tools können Bewerbungen schneller sortieren und Prozesse vereinheitlichen. Wir müssen aber sicherstellen, dass Effizienz nicht auf Kosten von Fairness geht.",
+      "Regulierung": "Audits und Veröffentlichungspflichten können ein Anfang sein, ersetzen aber keine klare Verantwortlichkeit und keine starke Kontrolle problematischer Systeme."
+    },
+    "theories": {
+      "consequentialism": "Ein Bias-Audit senkt potenziell den Schaden für diskriminierte Gruppen und erhöht die Effizienz der Personalauswahl. Der Nutzen hängt aber davon ab, ob Audits echte Fehler aufdecken oder nur formal bestehen – bloße Offenlegungspflicht ohne Konsequenz bringt wenig Folgenverbesserung für Betroffene.",
+      "deontology": "Bewerber:innen haben ein Recht auf eine nachvollziehbare, nicht-diskriminierende Entscheidung, unabhängig davon, wie viel Effizienz das Tool dem Unternehmen bringt. Eine Pflicht zur Offenlegung und zum Widerspruch besteht unabhängig vom Geschäftsnutzen.",
+      "virtue_duty_ethics": "Verantwortungsbewusste Unternehmen würden Tools nicht nur einsetzen, weil sie legal audit-pflichtig sind, sondern aus eigenem Interesse an fairer Behandlung – Sorgfalt und Rechenschaftsbereitschaft gegenüber Bewerber:innen als Haltung, nicht nur als Compliance."
+    },
+    "timeline": [
+      {"year": "2021", "text": "New York City verabschiedet Local Law 144."},
+      {"year": "2023", "text": "Die Durchsetzung der Regeln für automatisierte Beschäftigungsentscheidungstools beginnt."},
+      {"year": "2024", "text": "Studien diskutieren Grenzen und praktische Probleme der Audit-Regelung."}
+    ],
+    "scores": {"harm": 3, "reach": 4, "tech": 5, "political": 4, "personal": 4},
+    "related": ["rotterdam-welfare-algorithm", "detroit-facial-recognition", "amsterdam-algorithm-register"],
+    "sources": [
+      {"label": "NYC DCWP: Automated Employment Decision Tools (Local Law 144)", "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page"},
+      {"label": "NYC DCWP: AEDT Frequently Asked Questions (PDF)", "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf"},
+      {"label": "Wright et al. 2024: Null Compliance – NYC Local Law 144 and Algorithm Accountability", "url": "https://arxiv.org/abs/2406.01399"}
+    ],
+    "interactionHint": "Teste im Policy-Slider, ob reine Transparenz reicht oder ob zusätzlich Widerspruchsrechte nötig wären.",
+    "trueEventBasis": "New York City Local Law 144 zu Automated Employment Decision Tools im Beschäftigungskontext; Durchsetzung ab 2023.",
+    "reflectionPrompts": [
+      "Welche Informationen brauchen Bewerber:innen wirklich, um eine algorithmische Entscheidung anzufechten?",
+      "Ist ein Bias-Audit genug, wenn Betroffene die Kriterien weiterhin nicht verstehen?"
+    ]
+  },
+  {
+    "id": "detroit-facial-recognition",
+    "city": "Detroit",
+    "country": "USA",
+    "coordinates": [42.3314, -83.0458],
+    "category": "ueberwachung",
+    "theme": "Gesichtserkennung & Grundrechte",
+    "markerColor": "#fb7185",
+    "shortTitle": "Falsche Festnahme durch Gesichtserkennung",
+    "subtitle": "Ein algorithmischer Treffer kann zum realen Polizeieingriff werden.",
+    "story": "Robert Williams wurde 2020 in der Nähe von Detroit festgenommen, nachdem ein Gesichtserkennungssystem ihn fälschlich mit einem Verdächtigen in Verbindung gebracht hatte. Der Fall zeigt, wie gefährlich es wird, wenn ein algorithmischer Hinweis praktisch wie ein Beweis behandelt wird.",
+    "background": "Der Fall Williams wurde international bekannt und von Bürgerrechtsorganisationen als Beispiel für Risiken polizeilicher Gesichtserkennung diskutiert. In Detroit wurden später weitere Fälle fehlerhafter Gesichtserkennungszuordnungen öffentlich.",
+    "ethicalProblem": "Die Technik produziert keinen neutralen Beweis, sondern eine Wahrscheinlichkeit. Wird diese Wahrscheinlichkeit ohne ausreichende menschliche Prüfung genutzt, können Unschuldige festgenommen werden.",
+    "whatWouldBeFair": "Fair wäre, Gesichtserkennung höchstens als schwachen Ermittlungsansatz zu verwenden, klare Dokumentationspflichten einzuführen, Betroffene zu informieren und unabhängige Kontrolle zu ermöglichen.",
+    "stakeholders": ["Verdächtige", "Familien", "Polizei", "Gerichte", "Stadtverwaltung", "Tech-Anbieter"],
+    "values": ["Sicherheit", "Fairness", "Privatsphäre", "Rechtsstaatlichkeit", "Würde"],
+    "perspectives": {
+      "Betroffene Person": "Ich werde durch einen technischen Fehler verdächtigt und verliere Vertrauen in Polizei und Justiz.",
+      "Polizei": "Gesichtserkennung kann Ermittlungen beschleunigen, darf aber nicht als alleinige Grundlage für Eingriffe dienen.",
+      "Zivilgesellschaft": "Der Fall zeigt, dass technische Systeme in bestehenden Machtstrukturen wirken und dort besonders verletzliche Gruppen treffen können."
+    },
+    "theories": {
+      "consequentialism": "Gesichtserkennung kann im Erfolgsfall Ermittlungen beschleunigen und Straftaten aufklären. Der Fall Williams zeigt aber den gegenteiligen Effekt: eine falsche Festnahme, Vertrauensverlust und persönlichen Schaden, der den möglichen Ermittlungsnutzen im Einzelfall deutlich übersteigt.",
+      "deontology": "Eine Festnahme ohne ausreichende menschliche Prüfung verletzt das Recht auf ein faires Verfahren und auf Unschuldsvermutung. Diese Rechte gelten unabhängig davon, wie effizient der technologische Hinweis erscheint.",
+      "virtue_duty_ethics": "Verantwortungsvolle Polizeiarbeit würde Zurückhaltung und Sorgfalt zeigen: einen algorithmischen Treffer als schwachen Hinweis behandeln statt als Beweis, und Fehler öffentlich eingestehen statt sie zu verschleiern."
+    },
+    "timeline": [
+      {"year": "2020", "text": "Robert Williams wird nach einem fehlerhaften Gesichtserkennungs-Match festgenommen."},
+      {"year": "2020+", "text": "Der Fall wird Teil einer breiteren Debatte über Gesichtserkennung, Bias und Polizeipraxis."}
+    ],
+    "scores": {"harm": 5, "reach": 3, "tech": 5, "political": 4, "personal": 5},
+    "related": ["london-live-facial-recognition", "rotterdam-welfare-algorithm", "nyc-ai-recruiting"],
+    "sources": [
+      {"label": "ACLU: Williams v. City of Detroit – Face Recognition False Arrest", "url": "https://www.aclu.org/cases/williams-v-city-of-detroit-face-recognition-false-arrest"},
+      {"label": "ACLU Michigan: Facial Recognition case page", "url": "https://www.aclumich.org/cases/facial-recognition/"},
+      {"label": "University of Michigan Law: Flawed facial recognition and historic settlement", "url": "https://quadrangle.michigan.law.umich.edu/issues/winter-2024-2025/flawed-facial-recognition-technology-leads-wrongful-arrest-and-historic"}
+    ],
+    "interactionHint": "Klicke die Stationen der Verantwortungskette durch: Kamera, Algorithmus, Ermittler:in, Gericht, Korrektur.",
+    "trueEventBasis": "Robert Williams wurde 2020 nach einem falschen Gesichtserkennungs-Match festgenommen; der Fall wurde später rechtlich aufgearbeitet.",
+    "reflectionPrompts": [
+      "Darf ein algorithmischer Treffer überhaupt Teil einer Verdachtskette sein?",
+      "Welche Mindestprüfung muss passieren, bevor Polizei in Grundrechte eingreift?"
+    ]
+  },
+  {
+    "id": "rotterdam-welfare-algorithm",
+    "city": "Rotterdam",
+    "country": "Niederlande",
+    "coordinates": [51.9244, 4.4777],
+    "category": "ki_bias",
+    "theme": "KI & Sozialstaat",
+    "markerColor": "#fb923c",
+    "shortTitle": "Wohlfahrtsalgorithmus und Verdachtslogik",
+    "subtitle": "Ein Risikoscore soll Betrug finden – kann aber vulnerable Gruppen besonders treffen.",
+    "story": "Rotterdam nutzte einen Algorithmus, um Sozialleistungsbeziehende für Betrugsprüfungen zu priorisieren. Recherchen zeigten, wie ein scheinbar technischer Score Menschen in existenziellen Situationen unter Verdacht setzen kann.",
+    "background": "Wenn Behörden knappe Prüfressourcen steuern wollen, wirken Risikoscores effizient. Für Betroffene kann ein hoher Score aber Stress, Kontrollbesuche, Leistungsstopp und das Gefühl bedeuten, dem System nicht widersprechen zu können.",
+    "ethicalProblem": "Darf der Sozialstaat Bedürftige algorithmisch unter Verdacht stellen, wenn Fehler Lebensgrundlagen bedrohen und bestimmte Gruppen überproportional markiert werden können?",
+    "whatWouldBeFair": "Fair wäre mindestens eine nachvollziehbare Begründung, unabhängige Prüfung, Recht auf menschliche Einzelfallentscheidung und ein Verbot sensibler oder diskriminierender Proxy-Merkmale.",
+    "trueEventBasis": "Investigativrecherchen von Lighthouse Reports/WIRED analysierten Rotterdams Welfare-Fraud-Risikoscore und seine möglichen Diskriminierungsrisiken.",
+    "stakeholders": ["Leistungsbeziehende", "Sozialbehörde", "Datenwissenschaftler:innen", "Gerichte", "Bürgerrechtsgruppen"],
+    "values": ["Würde", "Nichtdiskriminierung", "Missbrauchsbekämpfung", "Anfechtbarkeit", "Transparenz"],
+    "perspectives": {
+      "Betroffene Person": "Ich brauche Unterstützung und werde zugleich vom System als Risiko betrachtet. Wenn ich den Score nicht verstehe, kann ich mich kaum verteidigen.",
+      "Behörde": "Wir müssen Betrug verhindern und Ressourcen zielgerichtet einsetzen. Gleichzeitig dürfen Effizienzgewinne nicht zu ungerechter Verdächtigung führen.",
+      "Zivilgesellschaft": "Gerade im Sozialstaat sind Machtgefälle groß. Algorithmen können Vorurteile verstärken, wenn sie arme oder migrantische Menschen häufiger markieren."
+    },
+    "theories": {
+      "consequentialism": "Weniger Betrug spart Steuergeld und kann Vertrauen in den Sozialstaat stärken. Wenn der Score aber überproportional unschuldige, ohnehin vulnerable Menschen markiert, überwiegt der Schaden – Stress, Leistungsstopps, Stigmatisierung – den erzielten Nutzen.",
+      "deontology": "Menschen haben ein Recht, nicht ohne nachvollziehbaren Grund unter Verdacht gestellt zu werden, insbesondere wenn ihre Existenzgrundlage betroffen ist. Diese Pflicht zur fairen Behandlung gilt unabhängig von Effizienzgewinnen der Betrugsbekämpfung.",
+      "virtue_duty_ethics": "Ein verantwortungsvoller Sozialstaat würde Sorgfalt und Augenmaß zeigen: Verdacht nicht automatisiert erzeugen, sondern menschliche Prüfung und Fürsorgepflicht gegenüber ohnehin bedürftigen Menschen in den Vordergrund stellen."
+    },
+    "timeline": [
+      {"year": "2017/2018", "text": "Rotterdam setzt algorithmische Risikoscores zur Sozialkontrolle ein."},
+      {"year": "2021", "text": "Die Nutzung wird nach Kritik pausiert."},
+      {"year": "2023", "text": "Recherchen veröffentlichen Details zu Modell, Daten und Diskriminierungsrisiken."}
+    ],
+    "scores": {"harm": 4, "reach": 4, "tech": 5, "political": 5, "personal": 5},
+    "related": ["nyc-ai-recruiting", "detroit-facial-recognition", "amsterdam-algorithm-register"],
+    "sources": [
+      {"label": "Lighthouse Reports: Inside a Fraud Prediction Algorithm", "url": "https://www.lighthousereports.com/investigation/unlocking-a-welfare-fraud-prediction-algorithm/"},
+      {"label": "WIRED: This Algorithm Could Ruin Your Life", "url": "https://www.wired.com/story/welfare-algorithms-discrimination/"},
+      {"label": "Social Protection AI: Rotterdam Municipal Welfare Fraud Prediction Algorithm", "url": "https://socialprotectionai.org/use-case/NLD-002"}
+    ],
+    "interactionHint": "Teste, ob ein System in existenziellen Bereichen überhaupt nur reguliert werden sollte oder ob bestimmte Anwendungen verboten gehören.",
+    "reflectionPrompts": [
+      "Soll es in existenziellen Bereichen ein Recht auf menschliche Entscheidung geben?",
+      "Wie erkennt man Diskriminierung, wenn das Modell schwer durchschaubar ist?"
+    ]
+  },
+  {
+    "id": "london-live-facial-recognition",
+    "city": "London",
+    "country": "Vereinigtes Königreich",
+    "coordinates": [51.5072, -0.1276],
+    "category": "ueberwachung",
+    "theme": "Live Facial Recognition",
+    "markerColor": "#fb7185",
+    "shortTitle": "Gesichtserkennung im öffentlichen Raum",
+    "subtitle": "Sicherheitstechnologie verändert, wie frei man sich in der Stadt bewegt.",
+    "story": "Die Metropolitan Police nutzt Live Facial Recognition an ausgewählten Orten. Kameras vergleichen Gesichter in Echtzeit mit Watchlists. Befürworter sehen ein Werkzeug gegen schwere Kriminalität, Kritiker warnen vor Massenüberwachung und chilling effects.",
+    "background": "London ist einer der bekanntesten europäischen Orte für die Debatte über polizeiliche Live-Gesichtserkennung. Medien, Bürgerrechtsgruppen und Datenschutzexpert:innen diskutieren Fehlerquoten, Rechtsgrundlagen und Grundrechte.",
+    "ethicalProblem": "Auch wenn nur Gesuchte identifiziert werden sollen, werden viele unbeteiligte Menschen im öffentlichen Raum gescannt. Dadurch verändert sich das Verhältnis zwischen Bürger:innen und Staat.",
+    "whatWouldBeFair": "Fair wäre eine klare gesetzliche Grundlage, enge Zweckbindung, unabhängige Kontrolle, transparente Watchlists und wirksame Möglichkeiten, Missbrauch anzufechten.",
+    "stakeholders": ["Passant:innen", "Polizei", "gesuchte Personen", "Bürgerrechtsgruppen", "Datenschutzbehörden", "Gerichte"],
+    "values": ["Sicherheit", "Privatsphäre", "Freiheit", "Verhältnismäßigkeit", "Transparenz"],
+    "perspectives": {
+      "Passant:in": "Ich möchte mich in der Stadt bewegen können, ohne ständig biometrisch überprüft zu werden.",
+      "Polizei": "Die Technik kann helfen, gefährliche gesuchte Personen schneller zu finden.",
+      "Bürgerrechtsgruppe": "Wenn solche Systeme normal werden, wird öffentlicher Raum zu einem Ort permanenter Kontrolle."
+    },
+    "theories": {
+      "consequentialism": "Live-Gesichtserkennung kann helfen, gefährliche Personen schneller zu identifizieren und Straftaten zu verhindern. Dem steht gegenüber, dass praktisch die gesamte Bevölkerung im Einsatzgebiet gescannt wird – der Nutzen für wenige Treffer trägt einen breiten Überwachungseffekt für viele Unbeteiligte.",
+      "deontology": "Jede Person hat ein Recht, sich im öffentlichen Raum ohne anlasslose biometrische Erfassung zu bewegen. Dieses Recht darf nicht allein deshalb eingeschränkt werden, weil die Technik verfügbar ist und im Einzelfall nützlich sein könnte.",
+      "virtue_duty_ethics": "Eine verantwortungsbewusste Polizei würde Zurückhaltung als Tugend begreifen: Technologie nur dort einsetzen, wo sie wirklich nötig ist, Fehler offen kommunizieren und die Bevölkerung nicht pauschal unter Beobachtung stellen."
+    },
+    "timeline": [
+      {"year": "2020", "text": "Die Metropolitan Police kündigt operative Einsätze von Live Facial Recognition an."},
+      {"year": "2020er", "text": "Debatten über Regulierung, Fehler und Grundrechte halten an."}
+    ],
+    "scores": {"harm": 4, "reach": 5, "tech": 5, "political": 5, "personal": 4},
+    "related": ["detroit-facial-recognition", "singapore-tracetogether", "amsterdam-algorithm-register"],
+    "sources": [
+      {"label": "Metropolitan Police: Live Facial Recognition", "url": "https://www.met.police.uk/advice/advice-and-information/facial-recognition/live-facial-recognition/"},
+      {"label": "ICO: King's Cross live facial recognition decision letter", "url": "https://cy.ico.org.uk/media2/le5n51jj/ic-389598-z4n3-kings-cross-decision-letter.pdf"},
+      {"label": "Ada Lovelace Institute: Biometrics governance report", "url": "https://www.adalovelaceinstitute.org/report/biometrics-governance/"}
+    ],
+    "interactionHint": "Wechsle zwischen Sicherheits- und Freiheitslinse und beobachte, wie sich die Bewertung ändert.",
+    "trueEventBasis": "London steht für laufende Debatten um polizeiliche Live Facial Recognition und private biometrische Überwachung, etwa in King's Cross.",
+    "reflectionPrompts": [
+      "Ist öffentlicher Raum noch frei, wenn Identifikation in Echtzeit möglich ist?",
+      "Welche Transparenz reicht bei biometrischer Überwachung?"
+    ]
+  },
+  {
+    "id": "sf-autonomous-cars",
+    "city": "San Francisco",
+    "country": "USA",
+    "coordinates": [37.7749, -122.4194],
+    "category": "mobilitaet",
+    "theme": "Autonomes Fahren",
+    "markerColor": "#a78bfa",
+    "shortTitle": "Robotaxis zwischen Innovation und Risiko",
+    "subtitle": "Wer trägt Verantwortung, wenn autonome Fahrzeuge im öffentlichen Raum versagen?",
+    "story": "San Francisco wurde zu einem Testfeld für Robotaxis. Nach Sicherheitsvorfällen setzte Kalifornien 2023 die fahrerlosen Genehmigungen von Cruise aus. Die Stadt wurde damit zum Symbol für die Frage, wie viel Risiko eine Gesellschaft für technische Innovation akzeptieren soll.",
+    "background": "Die kalifornische Verkehrsbehörde DMV suspendierte im Oktober 2023 Cruise-Genehmigungen für fahrerlosen Betrieb und verwies auf ein unangemessenes Risiko für die öffentliche Sicherheit. Medienberichte beschrieben außerdem Transparenzprobleme nach einem schweren Unfall.",
+    "ethicalProblem": "Autonome Fahrzeuge versprechen weniger Unfälle und effizientere Mobilität. Gleichzeitig werden öffentliche Straßen zu Testumgebungen, in denen Passant:innen und Einsatzkräfte Risiken tragen, die sie nicht gewählt haben.",
+    "whatWouldBeFair": "Fair wäre eine Zulassung, die Sicherheitsdaten transparent macht, Vorfälle unabhängig untersucht und Bürger:innen nicht unfreiwillig zu Testpersonen macht.",
+    "stakeholders": ["Fußgänger:innen", "Fahrgäste", "Stadtverwaltung", "Robotaxi-Unternehmen", "Regulierungsbehörden", "Rettungsdienste"],
+    "values": ["Sicherheit", "Innovation", "Haftung", "Transparenz", "öffentlicher Raum"],
+    "perspectives": {
+      "Bürger:in": "Ich möchte neue Mobilität nutzen können, aber nicht, dass meine Straße zum unbeaufsichtigten Experiment wird.",
+      "Unternehmen": "Ohne reale Tests lässt sich autonome Mobilität kaum verbessern. Vertrauen entsteht aber nur durch Offenheit über Fehler.",
+      "Regulierung": "Bei schwerwiegenden Sicherheits- und Transparenzproblemen muss der Staat eingreifen können."
+    },
+    "theories": {
+      "consequentialism": "Autonome Fahrzeuge könnten langfristig Unfälle senken und Mobilität verbessern. Solange Sicherheitsdaten und Fehlerquoten aber nicht transparent sind, lässt sich der tatsächliche Nutzen gegen das Risiko für unbeteiligte Passant:innen kaum verlässlich abwägen.",
+      "deontology": "Menschen, die sich im öffentlichen Raum bewegen, haben nicht zugestimmt, Teil eines technischen Experiments zu sein. Ihr Recht auf Sicherheit darf nicht dem Innovationsinteresse der Unternehmen untergeordnet werden.",
+      "virtue_duty_ethics": "Verantwortungsvolle Unternehmen würden Transparenz über Vorfälle als Pflicht behandeln, nicht als Imageproblem – Offenheit nach einem schweren Unfall wäre ein Ausdruck von Integrität statt Risikomanagement."
+    },
+    "timeline": [
+      {"year": "2023", "text": "Kalifornische Behörden erlauben mehr Robotaxi-Betrieb in San Francisco."},
+      {"year": "Oktober 2023", "text": "Die DMV suspendiert Cruise-Genehmigungen für fahrerlosen Betrieb."}
+    ],
+    "scores": {"harm": 4, "reach": 4, "tech": 5, "political": 4, "personal": 4},
+    "related": ["toronto-sidewalk", "hangzhou-city-brain", "nyc-ai-recruiting"],
+    "sources": [
+      {"label": "California DMV: Statement on Cruise LLC Suspension", "url": "https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/"},
+      {"label": "Associated Press: California regulators suspend Cruise robotaxi service", "url": "https://apnews.com/article/8aa872f6b87bbff59e9c86471e87b0e7"},
+      {"label": "NHTSA recall data: Cruise autonomous driving system", "url": "https://www.nhtsa.gov/vehicle/2023/CRUISE/AUTONOMOUS%252520DRIVING%252520SYSTEM/ADS/1%252520ADS#recalls"}
+    ],
+    "interactionHint": "Schiebe den Regler von 'testen' zu 'stoppen' und vergleiche Innovationsgewinn mit Sicherheitsrisiko.",
+    "trueEventBasis": "Kalifornien suspendierte 2023 die fahrerlosen Betriebs- und Testgenehmigungen von Cruise wegen Sicherheitsbedenken.",
+    "reflectionPrompts": [
+      "Wer darf entscheiden, wie viel Risiko eine Stadt für Innovation akzeptiert?",
+      "Sind Passant:innen Teil eines Experiments, wenn autonome Fahrzeuge im öffentlichen Raum getestet werden?"
+    ]
+  },
+  {
+    "id": "toronto-sidewalk",
+    "city": "Toronto",
+    "country": "Kanada",
+    "coordinates": [43.6532, -79.3832],
+    "category": "smart_city",
+    "theme": "Smart City & Datengovernance",
+    "markerColor": "#60a5fa",
+    "shortTitle": "Sidewalk Labs und die Frage: Wem gehört die Stadt?",
+    "subtitle": "Eine smarte Stadt kann auch zur privaten Dateninfrastruktur werden.",
+    "story": "Auf Torontos Waterfront sollte mit Sidewalk Labs ein hochdigitales Stadtquartier entstehen. Die Idee versprach Innovation, Nachhaltigkeit und Effizienz. Kritiker:innen fragten: Wer kontrolliert die Daten, die Infrastruktur und die Regeln der Stadt?",
+    "background": "Sidewalk Labs, Teil von Alphabet, plante ab 2017 das Quayside-Projekt in Toronto. 2020 wurde das Projekt eingestellt. Neben wirtschaftlicher Unsicherheit standen schon zuvor Datenschutz, Governance und Konzernmacht im Zentrum der Debatte.",
+    "ethicalProblem": "Wenn ein privates Unternehmen digitale Stadtinfrastruktur gestaltet, verschieben sich Macht und Kontrolle. Die Stadt wird nicht nur gebaut, sondern auch vermessen, optimiert und verwaltet.",
+    "whatWouldBeFair": "Fair wäre eine Smart City, deren Datenregeln demokratisch festgelegt werden, in der Datensparsamkeit gilt und öffentliche Interessen Vorrang vor Geschäftsmodellen haben.",
+    "stakeholders": ["Einwohner:innen", "Stadtverwaltung", "Sidewalk Labs", "Alphabet", "Datenschutzgruppen", "Stadtplaner:innen"],
+    "values": ["Demokratie", "Privatsphäre", "Innovation", "öffentliche Kontrolle", "Datensouveränität"],
+    "perspectives": {
+      "Einwohner:in": "Ich möchte von smarter Infrastruktur profitieren, ohne permanent vermessen zu werden.",
+      "Unternehmen": "Digitale Stadtplanung kann Verkehr, Energie und Wohnen effizienter machen.",
+      "Demokratie-Perspektive": "Städtische Regeln dürfen nicht indirekt von privaten Plattformen geschrieben werden."
+    },
+    "theories": {
+      "consequentialism": "Ein datengetriebenes Stadtquartier könnte Verkehr, Energie und Wohnen effizienter gestalten. Wenn aber ein einzelner privater Konzern die Datenregeln faktisch mitbestimmt, ist unklar, ob der Effizienzgewinn die Verschiebung öffentlicher Kontrolle rechtfertigt.",
+      "deontology": "Bürger:innen haben ein Recht auf demokratische Mitbestimmung über die Regeln, nach denen ihre Stadt und ihre Daten verwaltet werden. Dieses Recht darf nicht durch private Vertragsgestaltung umgangen werden, selbst wenn das Projekt technisch überzeugend wirkt.",
+      "virtue_duty_ethics": "Eine integre Stadtverwaltung würde von Anfang an Transparenz über Dateninteressen suchen und öffentliche Interessen konsequent vor Geschäftsmodelle stellen, statt sich von Innovationsversprechen leiten zu lassen."
+    },
+    "timeline": [
+      {"year": "2017", "text": "Sidewalk Labs wird als Partner für Quayside ausgewählt."},
+      {"year": "2019", "text": "Masterplan und Daten-Governance-Debatten werden öffentlich diskutiert."},
+      {"year": "2020", "text": "Sidewalk Labs gibt das Projekt auf."}
+    ],
+    "scores": {"harm": 3, "reach": 5, "tech": 5, "political": 5, "personal": 3},
+    "related": ["amsterdam-algorithm-register", "hangzhou-city-brain", "singapore-tracetogether"],
+    "sources": [
+      {"label": "Waterfront Toronto: Quayside project", "url": "https://www.waterfrontoronto.ca/our-projects/quayside"},
+      {"label": "Waterfront Toronto: Quayside Roundtable Report (Sidewalk Toronto)", "url": "https://www.waterfrontoronto.ca/sites/default/files/documents/swt-rt4-final-report-compressed.pdf"},
+      {"label": "Axios: Alphabet's Sidewalk Labs drops Toronto smart city project", "url": "https://www.axios.com/2020/05/07/alphabets-sidewalk-labs-drops-toronto-smart-city-project"}
+    ],
+    "interactionHint": "Nutze die Datenkarte: Welche Daten wären nötig, nützlich oder gefährlich?",
+    "trueEventBasis": "Das Sidewalk-Toronto/Quayside-Projekt wurde 2017 gestartet und 2020 beendet; Daten-Governance und demokratische Kontrolle waren zentrale Streitpunkte.",
+    "reflectionPrompts": [
+      "Wer besitzt Daten, die im öffentlichen Raum entstehen?",
+      "Wann wird Smart City zur Plattformstadt?"
+    ]
+  },
+  {
+    "id": "amsterdam-algorithm-register",
+    "city": "Amsterdam",
+    "country": "Niederlande",
+    "coordinates": [52.3676, 4.9041],
+    "category": "smart_city",
+    "theme": "Algorithmische Verwaltung & Transparenz",
+    "markerColor": "#a78bfa",
+    "shortTitle": "Algorithmusregister in der Stadtverwaltung",
+    "subtitle": "Transparenz soll sichtbar machen, wo automatisierte Systeme Verwaltungshandeln beeinflussen.",
+    "story": "Amsterdam steht für einen anderen Typ Ethikfall: nicht ein einzelner Skandal, sondern der Versuch, digitale Verwaltung nachvollziehbarer zu machen. Ein Algorithmusregister zeigt, welche Systeme die Stadt nutzt und welche Annahmen, Daten und Kontrollen dahinterstehen.",
+    "background": "Städte nutzen algorithmische Systeme für Verwaltung, Mobilität, Kontrolle und Dienstleistungen. Register sollen Bürger:innen erklären, warum ein System eingesetzt wird, welche Daten relevant sind und welche menschliche Kontrolle besteht. Gleichzeitig bleibt offen, ob Transparenz allein ausreicht.",
+    "ethicalProblem": "Wenn Verwaltung algorithmischer wird, brauchen Menschen nicht nur Effizienz, sondern Nachvollziehbarkeit, Beschwerdewege und demokratische Kontrolle.",
+    "whatWouldBeFair": "Fair wäre ein Register, das nicht nur technisch korrekt, sondern für normale Bürger:innen verständlich ist und mit Audits, Beschwerdewegen und klaren Verantwortlichen verbunden wird.",
+    "trueEventBasis": "Amsterdam/Helsinki und weitere europäische Städte haben öffentliche AI- bzw. Algorithmusregister als Transparenzinstrument aufgebaut.",
+    "stakeholders": ["Bürger:innen", "Stadtverwaltung", "Datenschutzbeauftragte", "Civic-Tech-Gruppen", "Softwareanbieter", "Politik"],
+    "values": ["Transparenz", "Kontrolle", "Vertrauen", "Effizienz", "Recht auf Erklärung"],
+    "perspectives": {
+      "Bürger:in": "Ich möchte wissen, ob ein Algorithmus in einer Entscheidung über mich steckt und wie ich Fehler korrigieren kann.",
+      "Verwaltung": "Automatisierung kann Prozesse verbessern. Ein Register hilft, Vertrauen aufzubauen und die eigene Verantwortung sichtbar zu machen.",
+      "Zivilgesellschaft": "Transparenz ist nur der Anfang. Ohne Audit, Beteiligung und Rechtsmittel bleibt ein Register schnell eine schöne Oberfläche."
+    },
+    "theories": {
+      "consequentialism": "Ein öffentliches Register kann Vertrauen stärken und Fehler früher sichtbar machen, was langfristig Verwaltungsschäden reduziert. Der Nutzen bleibt aber gering, wenn das Register zwar existiert, aber niemand es versteht oder nutzt.",
+      "deontology": "Bürger:innen haben ein Recht auf Erklärung, wenn algorithmische Systeme sie betreffen – unabhängig davon, wie effizient die Verwaltung dadurch wird. Dieses Recht verlangt echte Verständlichkeit, nicht nur formale Offenlegung.",
+      "virtue_duty_ethics": "Eine verantwortungsbewusste Verwaltung würde Transparenz aus eigenem Antrieb suchen, nicht nur um Kritik vorzubeugen – Offenheit als Ausdruck von Rechenschaftsbereitschaft gegenüber den Bürger:innen."
+    },
+    "timeline": [
+      {"year": "2020", "text": "Amsterdam und Helsinki veröffentlichen frühe AI-Register und White-Paper-Materialien."},
+      {"year": "2020er", "text": "Europäische Städte entwickeln gemeinsame Standards für algorithmische Transparenz."},
+      {"year": "laufend", "text": "Register werden erweitert, aktualisiert und mit neuen Governance-Fragen verbunden."}
+    ],
+    "scores": {"harm": 2, "reach": 4, "tech": 4, "political": 4, "personal": 3},
+    "related": ["toronto-sidewalk", "rotterdam-welfare-algorithm", "london-live-facial-recognition"],
+    "sources": [
+      {"label": "Algorithmic Transparency Standard: Algorithm Register", "url": "https://www.algorithmregister.org/"},
+      {"label": "OpenResearch Amsterdam: Public AI Registers", "url": "https://openresearch.amsterdam/en/page/73074/public-ai-registers"},
+      {"label": "Netherlands Algorithm Register: Municipality of Amsterdam", "url": "https://algoritmes.overheid.nl/en/organisatie/gm0363"}
+    ],
+    "interactionHint": "Prüfe, ob Transparenz allein genügt oder ob zusätzlich Einspruch, Audit und Verbote nötig sind.",
+    "reflectionPrompts": [
+      "Wie verständlich muss ein Register für Nicht-Techniker:innen sein?",
+      "Wann braucht es mehr als Transparenz, etwa Verbote oder unabhängige Kontrolle?"
+    ]
+  },
+  {
+    "id": "hangzhou-city-brain",
+    "city": "Hangzhou",
+    "country": "China",
+    "coordinates": [30.2741, 120.1551],
+    "category": "smart_city",
+    "theme": "KI-Stadtsteuerung",
+    "markerColor": "#60a5fa",
+    "shortTitle": "Alibaba City Brain",
+    "subtitle": "Effiziente Stadt – aber zu welchem Preis?",
+    "story": "Hangzhou ist eng mit Alibabas City-Brain-Projekt verbunden. Das System nutzt große Mengen städtischer Daten, etwa zur Verkehrssteuerung. Es zeigt den Kernkonflikt vieler Smart Cities: Effizienz kann wachsen, aber auch Kontrolle und Abhängigkeit.",
+    "background": "City Brain wurde als KI-gestütztes Stadtmanagementsystem bekannt, das Verkehrsflüsse und urbane Abläufe optimieren soll. Internationale Berichte diskutieren gleichzeitig Fragen nach Datenmacht, Überwachung und Export solcher Systeme.",
+    "ethicalProblem": "Je mehr eine Stadt optimiert wird, desto mehr Daten müssen gesammelt und ausgewertet werden. Aus Effizienz kann eine Infrastruktur permanenter Beobachtung entstehen.",
+    "whatWouldBeFair": "Fair wäre, Effizienzgewinne transparent zu machen, Datensammlung zu begrenzen und klare öffentliche Kontrolle über Anbieter und Zwecke einzuführen.",
+    "stakeholders": ["Bürger:innen", "Stadtregierung", "Alibaba", "Verkehrsteilnehmer:innen", "Datenschutzexpert:innen", "andere Städte"],
+    "values": ["Effizienz", "Privatsphäre", "Kontrolle", "Transparenz", "öffentlicher Nutzen"],
+    "perspectives": {
+      "Pendler:in": "Wenn Staus sinken, profitiere ich direkt. Aber ich weiß nicht, welche Daten dafür gesammelt werden.",
+      "Stadtregierung": "Ein datengetriebenes System kann Verkehr und Infrastruktur besser koordinieren.",
+      "Kritische Perspektive": "Wenn Datenströme zentralisiert werden, entstehen neue Formen städtischer Kontrolle."
+    },
+    "theories": {
+      "consequentialism": "Weniger Staus und effizientere Verkehrssteuerung bringen einen direkten, messbaren Nutzen für viele Pendler:innen. Der Preis dafür ist eine wachsende Dateninfrastruktur, deren langfristige Kontrollrisiken schwer gegen den kurzfristigen Effizienzgewinn abzuwägen sind.",
+      "deontology": "Bürger:innen haben ein Recht darauf zu wissen, welche Daten über sie gesammelt werden und zu welchem Zweck – dieses Recht besteht unabhängig davon, wie gut das System den Verkehr optimiert.",
+      "virtue_duty_ethics": "Eine verantwortungsvolle Stadtregierung würde Datensparsamkeit und Zweckbindung als Grundhaltung verankern, statt Effizienzgewinne unbegrenzt mit wachsender Datensammlung zu erkaufen."
+    },
+    "timeline": [
+      {"year": "2010er", "text": "City Brain wird in Hangzhou als Smart-City- und Verkehrsprojekt bekannt."},
+      {"year": "2018+", "text": "Internationale Berichte diskutieren Export und Überwachungsfragen."}
+    ],
+    "scores": {"harm": 3, "reach": 5, "tech": 5, "political": 5, "personal": 3},
+    "related": ["toronto-sidewalk", "amsterdam-algorithm-register", "singapore-tracetogether"],
+    "sources": [
+      {"label": "eHangzhou: Hangzhou launches City Brain 3.0", "url": "https://www.ehangzhou.gov.cn/2025-04/01/c_293162.htm"},
+      {"label": "Atlas of Urban Tech: Hangzhou City Brain", "url": "https://atlasofurbantech.org/cases/chn-hangzhou/"},
+      {"label": "Alibaba Cloud: City Brain solution overview", "url": "https://www.alibabacloud.com/solutions/intelligence-brain/city"}
+    ],
+    "interactionHint": "Schiebe Effizienz nach oben und beobachte, welche Risiken für Privatsphäre und Kontrolle steigen.",
+    "trueEventBasis": "Hangzhou ist ein Referenzfall für datengetriebene Stadtsteuerung durch City-Brain-Systeme, insbesondere Verkehr und Verwaltungsservices.",
+    "reflectionPrompts": [
+      "Wie transparent muss eine datengetriebene Stadtsteuerung sein?",
+      "Wo endet Effizienz und wo beginnt soziale Kontrolle?"
+    ]
+  },
+  {
+    "id": "singapore-tracetogether",
+    "city": "Singapur",
+    "country": "Singapur",
+    "coordinates": [1.3521, 103.8198],
+    "category": "datenschutz",
+    "theme": "Zweckbindung & Vertrauen",
+    "markerColor": "#22d3ee",
+    "shortTitle": "TraceTogether und Scope Creep",
+    "subtitle": "Daten für Gesundheit – später auch für Polizei?",
+    "story": "Singapurs TraceTogether-System wurde zur COVID-19-Kontaktverfolgung eingeführt. Später wurde öffentlich, dass Daten unter bestimmten Umständen auch für polizeiliche Ermittlungen zugänglich sein konnten. Das löste eine Debatte über Vertrauen und Zweckbindung aus.",
+    "background": "TraceTogether wurde als digitales Hilfsmittel zur Kontaktverfolgung genutzt. 2021 wurde im Parlament diskutiert, dass Daten durch die Polizei im Rahmen des Criminal Procedure Code genutzt werden konnten. Danach wurden Regeln zur Begrenzung auf schwere Straftaten eingeführt.",
+    "ethicalProblem": "Wenn Daten für einen Zweck gesammelt werden, aber später für einen anderen Zweck genutzt werden, entsteht Scope Creep. Selbst gute Ziele können Vertrauen zerstören, wenn Grenzen unklar sind.",
+    "whatWouldBeFair": "Fair wäre eine klare Zweckbindung vor Einführung, unabhängige Kontrolle, begrenzte Speicherung und transparente Kommunikation über Ausnahmen.",
+    "stakeholders": ["Bürger:innen", "Gesundheitsbehörden", "Polizei", "Regierung", "Datenschutzexpert:innen", "Erkrankte und Kontaktpersonen"],
+    "values": ["Gesundheitsschutz", "Privatsphäre", "Vertrauen", "Zweckbindung", "Transparenz"],
+    "perspectives": {
+      "Bürger:in": "Ich habe der Datennutzung zugestimmt, weil sie der Gesundheit dienen sollte. Wenn der Zweck sich ändert, fühle ich mich getäuscht.",
+      "Polizei": "Bei schweren Straftaten können vorhandene Daten für Ermittlungen relevant sein.",
+      "Public-Health-Perspektive": "Kontaktverfolgung funktioniert nur, wenn Menschen dem System vertrauen."
+    },
+    "theories": {
+      "consequentialism": "Polizeilicher Zugriff auf Gesundheitsdaten kann bei schweren Straftaten Ermittlungen unterstützen. Dieser begrenzte Nutzen steht aber dem Risiko gegenüber, dass Vertrauen in künftige Gesundheitstechnologien insgesamt beschädigt wird – mit potenziell größerem Gesamtschaden.",
+      "deontology": "Bürger:innen haben das Recht, dass Daten nur für den Zweck genutzt werden, dem sie zugestimmt haben. Eine spätere Zweckausweitung verletzt dieses Recht, selbst wenn der neue Zweck legitim erscheint.",
+      "virtue_duty_ethics": "Eine vertrauenswürdige Regierung würde Zweckbindung als Verpflichtung behandeln und Ausnahmen von Anfang an transparent kommunizieren, statt sie erst nach öffentlichem Druck einzuschränken."
+    },
+    "timeline": [
+      {"year": "2020", "text": "TraceTogether wird im Rahmen der Pandemie eingesetzt."},
+      {"year": "Januar 2021", "text": "Polizeizugriff auf Daten wird öffentlich diskutiert."},
+      {"year": "2021", "text": "Regeln zur Begrenzung der Nutzung werden beschlossen."}
+    ],
+    "scores": {"harm": 3, "reach": 5, "tech": 4, "political": 5, "personal": 4},
+    "related": ["london-live-facial-recognition", "toronto-sidewalk", "hangzhou-city-brain"],
+    "sources": [
+      {"label": "Singapore MDDI: Amendments on use of personal digital contact tracing data", "url": "https://www.mddi.gov.sg/newsroom/use-of-personal-digital-contact-tracing-data/"},
+      {"label": "BBC: Singapore reveals Covid privacy data available to police", "url": "https://www.bbc.com/news/world-asia-55541001"},
+      {"label": "Straits Times: Police can use TraceTogether data for criminal investigations", "url": "https://www.straitstimes.com/singapore/politics/police-can-use-tracetogether-data-for-criminal-investigations-0"}
+    ],
+    "interactionHint": "Aktiviere die Scope-Creep-Animation: Gesundheitsdaten wandern Schritt für Schritt in neue Zwecke.",
+    "trueEventBasis": "TraceTogether wurde zur Pandemie-Kontaktverfolgung genutzt; Anfang 2021 wurde die mögliche polizeiliche Nutzung öffentlich diskutiert und gesetzlich eingeschränkt.",
+    "reflectionPrompts": [
+      "Wie bindend müssen staatliche Zusagen zur Zweckbindung sein?",
+      "Wann zerstört eine spätere Zweckausweitung Vertrauen in sinnvolle Gesundheitstechnologie?"
+    ]
+  },
+  {
+    "id": "flint-water-crisis",
+    "city": "Flint",
+    "country": "USA",
+    "coordinates": [43.0125, -83.6875],
+    "category": "ressourcen",
+    "theme": "Wasser & Infrastruktur",
+    "markerColor": "#34d399",
+    "shortTitle": "Bleiverseuchtes Trinkwasser",
+    "subtitle": "Infrastrukturversagen wird zur Frage von Umweltgerechtigkeit.",
+    "story": "In Flint wurde 2014 die Wasserquelle gewechselt. Ohne ausreichenden Korrosionsschutz gelangte Blei aus Leitungen ins Trinkwasser. Bewohnerinnen und Bewohner beschwerten sich lange, bevor die Krise politisch anerkannt wurde.",
+    "background": "Die Flint-Wasserkrise entstand nach dem Wechsel der Wasserversorgung zum Flint River. Der fehlende Korrosionsschutz führte dazu, dass Blei aus alten Leitungen ins Trinkwasser gelangte. Die Krise wurde zu einem Beispiel für staatliche Verantwortung, Umweltgerechtigkeit und institutionelles Wegsehen.",
+    "ethicalProblem": "Grundversorgung darf nicht nach politischer Macht, Einkommen oder Wohnort unterschiedlich sicher sein. Wenn Warnungen von Bewohner:innen ignoriert werden, wird ein technisches Problem zu einem Gerechtigkeitsproblem.",
+    "whatWouldBeFair": "Fair wäre frühzeitige Vorsorge, transparente Messdaten, ernst genommene Bürgerhinweise, schnelle Ersatzversorgung und langfristige Sanierung der Infrastruktur.",
+    "stakeholders": ["Einwohner:innen", "Kinder", "Stadtverwaltung", "Bundesstaat Michigan", "Gesundheitsbehörden", "EPA"],
+    "values": ["Gesundheit", "Gerechtigkeit", "Verantwortung", "Vertrauen", "Vorsorge"],
+    "perspectives": {
+      "Bewohner:in": "Ich brauche sauberes Wasser und möchte, dass meine Beschwerden ernst genommen werden.",
+      "Behörde": "Entscheidungen über Infrastruktur müssen Kosten beachten, dürfen aber Gesundheitsschutz nicht vernachlässigen.",
+      "Umweltgerechtigkeit": "Die Krise zeigt, dass arme und marginalisierte Communities oft stärker von Umweltgefahren betroffen sind."
+    },
+    "theories": {
+      "consequentialism": "Der Quellenwechsel sollte kurzfristig Kosten senken, verursachte aber gesundheitliche Schäden bei tausenden Kindern und Erwachsenen sowie langfristige Sanierungskosten – der tatsächliche Gesamtschaden übersteigt die ursprünglich intendierte Einsparung bei weitem.",
+      "deontology": "Bewohner:innen haben ein Grundrecht auf sicheres Trinkwasser, unabhängig von Kostenerwägungen der Verwaltung. Ihre wiederholten Beschwerden hätten als berechtigter Anspruch behandelt werden müssen, nicht ignoriert werden dürfen.",
+      "virtue_duty_ethics": "Verantwortliche Behörden hätten aus Fürsorgepflicht und Wachsamkeit handeln müssen, sobald erste Warnzeichen auftraten – stattdessen zeigte sich ein Mangel an Sorgfalt und Zivilcourage gegenüber den eigenen Bürger:innen."
+    },
+    "timeline": [
+      {"year": "2014", "text": "Flint wechselt die Wasserquelle zum Flint River."},
+      {"year": "2015", "text": "Wissenschaftliche Tests und öffentliche Debatte machen die Bleibelastung sichtbar."},
+      {"year": "2016", "text": "Notstandserklärungen und Ermittlungen folgen."}
+    ],
+    "scores": {"harm": 5, "reach": 4, "tech": 2, "political": 5, "personal": 5},
+    "related": ["cape-town-day-zero", "paris-heat-oasis", "lagos-makoko"],
+    "sources": [
+      {"label": "U.S. EPA: Flint Drinking Water Response", "url": "https://www.epa.gov/flint"},
+      {"label": "U.S. EPA: Drinking Water – Flint", "url": "https://www.epa.gov/flint/drinking-water"},
+      {"label": "State of Michigan: Taking Action on Flint Water", "url": "https://www.michigan.gov/flintwater"}
+    ],
+    "interactionHint": "Nutze den Zeitstrahl, um zu sehen, an welcher Stelle Vorsorge und Transparenz hätten greifen müssen.",
+    "trueEventBasis": "Die Trinkwasserkrise begann nach dem Wasserquellenwechsel 2014; EPA-Maßnahmen und lange Wiederherstellungsprozesse folgten.",
+    "reflectionPrompts": [
+      "Wann werden technische Infrastrukturfragen zu Gerechtigkeitsfragen?",
+      "Welche Stimmen wurden zu spät ernst genommen?"
+    ]
+  },
+  {
+    "id": "cape-town-day-zero",
+    "city": "Kapstadt",
+    "country": "Südafrika",
+    "coordinates": [-33.9249, 18.4241],
+    "category": "ressourcen",
+    "theme": "Wasserknappheit & Verteilung",
+    "markerColor": "#34d399",
+    "shortTitle": "Day Zero",
+    "subtitle": "Was passiert, wenn eine Millionenstadt fast ohne Wasser dasteht?",
+    "story": "Kapstadt stand 2018 kurz vor dem sogenannten Day Zero, dem Tag, an dem die kommunale Wasserversorgung massiv eingeschränkt worden wäre. Strenge Sparmaßnahmen verhinderten den schlimmsten Fall, machten aber soziale Ungleichheiten sichtbar.",
+    "background": "Während der Wasserkrise sanken Staudammstände stark. Die Stadt reduzierte den Verbrauch durch Restriktionen, Kommunikation und Preissignale erheblich. Die Krise wurde international als Warnsignal für urbane Klimaanpassung diskutiert.",
+    "ethicalProblem": "Wasser ist lebensnotwendig. Wenn es knapp wird, stellt sich die Frage: Wer muss sparen, wer kann sich schützen und wer trägt die größten Lasten?",
+    "whatWouldBeFair": "Fair wäre eine Wasserpolitik, die Grundbedarf garantiert, Luxusverbrauch begrenzt, arme Haushalte schützt und langfristig in klimaresiliente Infrastruktur investiert.",
+    "stakeholders": ["Haushalte", "arme Communities", "Landwirtschaft", "Tourismus", "Stadtverwaltung", "zukünftige Generationen"],
+    "values": ["Grundversorgung", "Gerechtigkeit", "Nachhaltigkeit", "Klimaanpassung", "Solidarität"],
+    "perspectives": {
+      "Bewohner:in": "Ich muss Wasser sparen, aber nicht alle Menschen haben die gleichen Möglichkeiten dazu.",
+      "Stadtverwaltung": "Wir müssen Verbrauch schnell senken und gleichzeitig Panik vermeiden.",
+      "Gerechtigkeitsperspektive": "Wasserknappheit trifft nicht alle gleich: Geld, Wohnort und Infrastruktur entscheiden mit."
+    },
+    "theories": {
+      "consequentialism": "Einheitliche Sparvorgaben senkten den Gesamtverbrauch effektiv und verhinderten den Komplettausfall. Gleiche Prozentkürzungen wirken aber ungleich: für arme Haushalte, die ohnehin am Existenzminimum verbrauchen, bedeutet dieselbe Kürzung einen größeren Schaden als für wohlhabende Haushalte.",
+      "deontology": "Jede Person hat ein Recht auf einen gesicherten Grundbedarf an Wasser, unabhängig von Einkommen. Sparmaßnahmen dürfen dieses Recht nicht durch pauschale Kürzungen untergraben, die ärmere Haushalte unverhältnismäßig treffen.",
+      "virtue_duty_ethics": "Eine solidarische Stadtgemeinschaft würde Lasten nach Fähigkeit statt nach Gleichverteilung tragen – Rücksichtnahme auf die Verletzlichsten als Ausdruck gemeinsamer Verantwortung, nicht nur als Krisenmanagement."
+    },
+    "timeline": [
+      {"year": "2015–2018", "text": "Dürre und sinkende Staudammstände verschärfen die Krise."},
+      {"year": "2018", "text": "Day Zero wird durch drastische Einsparungen abgewendet bzw. verschoben."},
+      {"year": "nach 2018", "text": "Die Krise wird global als Lernfall für Wasserresilienz diskutiert."}
+    ],
+    "scores": {"harm": 4, "reach": 5, "tech": 2, "political": 5, "personal": 5},
+    "related": ["flint-water-crisis", "paris-heat-oasis", "dubai-migrant-labour"],
+    "sources": [
+      {"label": "City of Cape Town: Day Zero Disaster Plan FAQs (PDF)", "url": "https://resource.capetown.gov.za/cityassets/Media%20Centre%20Assets/Day%20Zero%20Disaster%20Plan%20FAQs.pdf"},
+      {"label": "World Bank: Water storage and Cape Town's 2018 drought", "url": "https://www.worldbank.org/en/news/feature/2023/02/03/water-storage-is-at-the-heart-of-climate-change-adaptation"},
+      {"label": "Cape Town Drought Response Learning Initiative: Day Zero", "url": "https://dayzero.org.za/"}
+    ],
+    "interactionHint": "Der Wasserverbrauchs-Slider zeigt, warum gleiche Prozentvorgaben sozial ungleich wirken können.",
+    "trueEventBasis": "Kapstadt näherte sich 2018 nach mehrjähriger Dürre dem Day-Zero-Szenario; Verbrauchsbeschränkungen und Kommunikation verhinderten den Komplettausfall.",
+    "reflectionPrompts": [
+      "Sollte Wasser streng pro Kopf zugeteilt werden?",
+      "Wie verhindert man, dass Krisenmaßnahmen arme Haushalte stärker belasten?"
+    ]
+  },
+  {
+    "id": "paris-heat-oasis",
+    "city": "Paris",
+    "country": "Frankreich",
+    "coordinates": [48.8566, 2.3522],
+    "category": "ressourcen",
+    "theme": "Klima-Anpassung & Stadtgerechtigkeit",
+    "markerColor": "#38bdf8",
+    "shortTitle": "OASIS-Schulhöfe gegen Hitzeinseln",
+    "subtitle": "Kühle Orte werden zur Frage sozialer Infrastruktur und Priorisierung.",
+    "story": "Paris reagiert auf urbane Hitzeinseln mit Projekten wie OASIS-Schulhöfen. Schulhöfe werden entsiegelt, begrünt und als kühlere Orte nutzbar gemacht. Die ethische Frage lautet: Wer bekommt zuerst Schutz vor Hitze?",
+    "background": "Hitzewellen treffen Städte ungleich. Kinder, ältere Menschen, schlecht isolierte Wohnungen und dicht bebaute Viertel sind besonders gefährdet. Klimaanpassung ist deshalb nicht nur Technik oder Stadtgrün, sondern eine Verteilungsfrage.",
+    "ethicalProblem": "Nach welchen Kriterien entscheidet eine Stadt, wo zuerst entsiegelt, begrünt und gekühlt wird, wenn Ressourcen begrenzt sind?",
+    "whatWouldBeFair": "Fair wäre eine Priorisierung nach Verwundbarkeit: besonders betroffene Viertel, Schulen, ältere Menschen und Menschen ohne Zugang zu privaten kühlen Räumen sollten sichtbar Vorrang bekommen.",
+    "trueEventBasis": "Paris OASIS ist ein EU-/Stadtprojekt zur Umgestaltung von Schulhöfen als Klima-Anpassungsmaßnahme gegen Urban Heat Islands.",
+    "stakeholders": ["Schüler:innen", "Anwohner:innen", "Stadtverwaltung", "Klimaplaner:innen", "ältere Menschen", "Wohnungswirtschaft"],
+    "values": ["Gesundheit", "Klimagerechtigkeit", "Kosten", "Zugang", "Zukunftsvorsorge"],
+    "perspectives": {
+      "Schüler:in": "Mein Schulhof soll im Sommer sicher und nutzbar bleiben. Hitze ist kein abstraktes Zukunftsproblem.",
+      "Stadtplanung": "Wir müssen Orte priorisieren, an denen Begrünung und Entsiegelung besonders viel Schutz bringen.",
+      "Anwohner:in": "Klimaanpassung darf nicht nur schöne Vorzeigeprojekte schaffen, sondern muss auch benachteiligte Viertel erreichen."
+    },
+    "theories": {
+      "consequentialism": "Begrünte Schulhöfe senken Hitzebelastung dort, wo Kinder viel Zeit verbringen, und bringen so einen konzentrierten Gesundheitsnutzen. Der Gesamtnutzen hängt stark davon ab, ob die Maßnahme dort priorisiert wird, wo die Verwundbarkeit am größten ist, statt dort, wo sie am sichtbarsten oder günstigsten umzusetzen ist.",
+      "deontology": "Kinder und vulnerable Gruppen haben ein Recht auf Schutz vor gesundheitsgefährdender Hitze, unabhängig davon, ob ihr Viertel politisch oder medial sichtbar ist. Priorisierung nach Sichtbarkeit statt nach Bedürftigkeit würde dieses Recht verletzen.",
+      "virtue_duty_ethics": "Eine gerechtigkeitsorientierte Stadtplanung würde bewusst zuerst dort handeln, wo die Not am größten ist, auch wenn das weniger repräsentativ wirkt als ein Vorzeigeprojekt in einem zentralen Viertel."
+    },
+    "timeline": [
+      {"year": "2018", "text": "Paris startet OASIS-Schulhöfe im Rahmen urbaner Klimaresilienz."},
+      {"year": "2020er", "text": "Schulhöfe werden als kühle Inseln und Begegnungsorte weiterentwickelt."},
+      {"year": "laufend", "text": "Hitzeanpassung wird mit sozialer Priorisierung und Stadtumbau verbunden."}
+    ],
+    "scores": {"harm": 3, "reach": 4, "tech": 2, "political": 4, "personal": 4},
+    "related": ["cape-town-day-zero", "flint-water-crisis", "barcelona-tourism-housing"],
+    "sources": [
+      {"label": "Portico / Urban Initiative: Paris OASIS", "url": "https://portico.urban-initiative.eu/uia/integrated-development-action/paris-oasis"},
+      {"label": "European Commission Inforegio: OASIS in Paris", "url": "https://ec.europa.eu/regional_policy/en/projects/France/oasis-in-paris-greening-the-city-and-reversing-climate-change-one-schoolyard-at-a-time"},
+      {"label": "Urban Sustainability Exchange: The Oasis Schoolyards project", "url": "https://use.metropolis.org/case-studies/the-oasis-schoolyards-project"}
+    ],
+    "interactionHint": "Prüfe, ob Klimaanpassung nach Kosten, Sichtbarkeit oder Verwundbarkeit priorisiert werden sollte.",
+    "reflectionPrompts": [
+      "Sollten vulnerable Gruppen Vorrang bei Klimaanpassung bekommen?",
+      "Wie balanciert man Denkmalschutz, Kosten und Hitzeschutz?"
+    ]
+  },
+  {
+    "id": "venice-overtourism",
+    "city": "Venedig",
+    "country": "Italien",
+    "coordinates": [45.4408, 12.3155],
+    "category": "stadt",
+    "theme": "Overtourism & Kulturerbe",
+    "markerColor": "#fbbf24",
+    "shortTitle": "Massentourismus in einer fragilen Stadt",
+    "subtitle": "Wenn eine Stadt zur Kulisse wird, geraten Bewohner:innen und Kulturerbe unter Druck.",
+    "story": "Venedig lebt vom Tourismus, aber leidet zugleich darunter. Besucherströme, Kreuzfahrtschiffe, steigende Kosten und Klimarisiken belasten die Stadt. UNESCO warnte vor Schäden durch Klimawandel, menschliche Eingriffe und Massentourismus.",
+    "background": "UNESCO empfahl 2023, Venedig wegen Gefahren für den außergewöhnlichen universellen Wert stärker zu schützen. Diskutiert werden unter anderem Massentourismus, Klimawandel, Managementprobleme und der Schutz historischer Bausubstanz.",
+    "ethicalProblem": "Wer darf eine Stadt nutzen? Tourismus bringt Einkommen, kann aber Wohnraum, Alltag und kulturelle Identität verdrängen.",
+    "whatWouldBeFair": "Fair wäre Tourismus, der lokale Lebensqualität schützt, Einnahmen gerechter verteilt und die ökologischen Grenzen der Stadt respektiert.",
+    "stakeholders": ["Einwohner:innen", "Tourist:innen", "Hotels", "lokale Geschäfte", "Stadtverwaltung", "UNESCO", "zukünftige Generationen"],
+    "values": ["Kulturerbe", "Lebensqualität", "Nachhaltigkeit", "wirtschaftlicher Nutzen", "Zugang"],
+    "perspectives": {
+      "Einwohner:in": "Meine Stadt soll kein Museum ohne Alltag werden.",
+      "Tourist:in": "Ich möchte Venedig erleben, ohne Teil der Überlastung zu sein.",
+      "Stadtverwaltung": "Wir müssen Einnahmen sichern und gleichzeitig die Stadt begrenzen, schützen und langfristig bewohnbar halten."
+    },
+    "theories": {
+      "consequentialism": "Tourismus bringt erhebliche Einnahmen, verursacht aber langfristig Schäden an Bausubstanz, Lebensqualität und sozialer Struktur der Stadt. Eine Zugangsgebühr kann versuchen, diesen Trade-off zu steuern, indem sie Einnahmen erzielt und gleichzeitig Besucherzahlen begrenzt.",
+      "deontology": "Einwohner:innen haben ein Recht, in ihrer Stadt zu leben, ohne dass ihr Alltag dem touristischen Nutzen untergeordnet wird. Dieses Recht besteht unabhängig davon, wie viel wirtschaftlichen Wert der Tourismus generiert.",
+      "virtue_duty_ethics": "Eine verantwortungsvolle Stadtverwaltung würde langfristigen Erhalt und Lebensqualität der Bewohner:innen über kurzfristige touristische Einnahmen stellen – Weitsicht statt reiner Gewinnorientierung."
+    },
+    "timeline": [
+      {"year": "1987", "text": "Venedig wird UNESCO-Welterbe."},
+      {"year": "2023", "text": "UNESCO warnt vor Gefahren durch Klimawandel, Entwicklung und Massentourismus."}
+    ],
+    "scores": {"harm": 4, "reach": 5, "tech": 1, "political": 4, "personal": 3},
+    "related": ["barcelona-tourism-housing", "rio-olympics-displacement", "paris-heat-oasis"],
+    "sources": [
+      {"label": "UNESCO World Heritage Centre: Venice and its Lagoon", "url": "https://whc.unesco.org/en/list/394/"},
+      {"label": "Comune di Venezia / Venezia Unica: Access Fee", "url": "https://cda.veneziaunica.it/en"},
+      {"label": "Associated Press: Venice extends day-tripper tax", "url": "https://apnews.com/article/9f9737667efda5d267ce7f7bf842eee9"}
+    ],
+    "interactionHint": "Der Tourismus-Regler zeigt, was bei weniger, reguliertem oder maximalem Tourismus auf dem Spiel steht.",
+    "trueEventBasis": "Venedig ist UNESCO-Welterbe und testet bzw. erweitert Zugangsgebühren, um Tagesbesucherverkehr und Overtourism zu steuern.",
+    "reflectionPrompts": [
+      "Hat eine historische Stadt ein Recht auf Schutz vor Übernutzung?",
+      "Wie verteilt man Nutzen und Belastung des Tourismus fair?"
+    ]
+  },
+  {
+    "id": "barcelona-tourism-housing",
+    "city": "Barcelona",
+    "country": "Spanien",
+    "coordinates": [41.3874, 2.1686],
+    "category": "stadt",
+    "theme": "Tourismus & Wohnraum",
+    "markerColor": "#fbbf24",
+    "shortTitle": "Kurzzeitvermietungen und Wohnraumdruck",
+    "subtitle": "Wenn Wohnungen zur touristischen Ressource werden, verändert sich die Stadt.",
+    "story": "Barcelona ist eine weltbekannte Tourismusstadt. Doch steigende Wohnkosten und Kurzzeitvermietungen führen zu Konflikten. Die Stadt kündigte an, touristische Wohnungslizenzen auslaufen zu lassen, um den Wohnraumdruck zu verringern.",
+    "background": "2024 kündigten Stadtverantwortliche an, bestehende Lizenzen für touristische Apartmentvermietungen bis 2028 auslaufen zu lassen. Die Maßnahme wurde mit stark gestiegenen Wohnkosten und der Belastung lokaler Nachbarschaften begründet.",
+    "ethicalProblem": "Tourismus bringt Einkommen, kann aber Menschen aus ihren Nachbarschaften verdrängen. Die Frage ist, ob eine Stadt primär Markt, Zuhause oder öffentliches Gut ist.",
+    "whatWouldBeFair": "Fair wäre ein Gleichgewicht, das Einkommen aus Tourismus ermöglicht, ohne bezahlbares Wohnen und Nachbarschaften zu zerstören.",
+    "stakeholders": ["Mieter:innen", "Eigentümer:innen", "Tourist:innen", "Plattformen", "Hotels", "Stadtverwaltung", "lokale Geschäfte"],
+    "values": ["Wohnen", "Eigentum", "wirtschaftlicher Nutzen", "Lebensqualität", "soziale Gerechtigkeit"],
+    "perspectives": {
+      "Mieter:in": "Ich möchte in meiner Stadt bleiben können, auch wenn sie attraktiv für Tourist:innen ist.",
+      "Vermieter:in": "Ich möchte mein Eigentum nutzen und Einnahmen erzielen.",
+      "Stadtverwaltung": "Wir müssen Tourismus steuern, damit die Stadt nicht ihre soziale Basis verliert."
+    },
+    "theories": {
+      "consequentialism": "Kurzzeitvermietungen bringen Eigentümer:innen und der lokalen Wirtschaft Einnahmen, treiben aber die Wohnkosten für die Mehrheit der Bevölkerung nach oben. Ein Auslaufen der Lizenzen könnte Wohnraum entlasten, kostet aber wirtschaftlichen Nutzen für Vermieter:innen und Plattformen.",
+      "deontology": "Menschen haben ein Recht auf bezahlbaren Wohnraum in der Stadt, in der sie leben. Dieses Grundbedürfnis wiegt stärker als das wirtschaftliche Interesse, Eigentum maximal gewinnbringend zu vermieten.",
+      "virtue_duty_ethics": "Eine Stadtverwaltung, die Gemeinwohl über kurzfristige Steuereinnahmen aus Tourismus stellt, zeigt Verantwortungsbereitschaft gegenüber den eigenen Bewohner:innen statt reiner Marktorientierung."
+    },
+    "timeline": [
+      {"year": "2010er", "text": "Tourismus und Plattformvermietung verstärken Debatten über Wohnraumdruck."},
+      {"year": "2024", "text": "Barcelona kündigt starke Einschränkungen für touristische Apartmentlizenzen an."},
+      {"year": "2028", "text": "Angekündigter Zielzeitpunkt für das Auslaufen bestehender Lizenzen."}
+    ],
+    "scores": {"harm": 4, "reach": 5, "tech": 2, "political": 5, "personal": 4},
+    "related": ["venice-overtourism", "rio-olympics-displacement", "paris-heat-oasis"],
+    "sources": [
+      {"label": "Barcelona City Council: Tourist accommodation and housing", "url": "https://meet.barcelona.cat/habitatgesturistics/en"},
+      {"label": "Ajuntament de Barcelona: Tourist flat licences after 2028", "url": "https://www.barcelona.cat/infobarcelona/en/tema/housing/barcelona-will-not-renew-any-tourist-flat-licences-after-2028_1415230.html"},
+      {"label": "Le Monde: Property owners and Barcelona tourist rental ban", "url": "https://www.lemonde.fr/en/europe/article/2024/09/16/barcelona-property-owners-organize-against-tourist-rental-ban_6726220_143.html"}
+    ],
+    "interactionHint": "Vergleiche die Perspektiven von Mieter:innen, Vermieter:innen und Tourist:innen.",
+    "trueEventBasis": "Barcelona kündigte an, Lizenzen für touristische Wohnungen nach 2028 nicht zu erneuern, um Wohnraum zurückzugewinnen.",
+    "reflectionPrompts": [
+      "Ist Wohnen zuerst Grundbedürfnis oder Marktgut?",
+      "Wie viel Einschränkung von Eigentumsinteressen ist gerechtfertigt, wenn Wohnraum knapp wird?"
+    ]
+  },
+  {
+    "id": "dhaka-rana-plaza",
+    "city": "Dhaka / Savar",
+    "country": "Bangladesch",
+    "coordinates": [23.8479, 90.2577],
+    "category": "arbeit",
+    "theme": "Lieferketten & Arbeitsschutz",
+    "markerColor": "#fb923c",
+    "shortTitle": "Rana Plaza und globale Lieferketten",
+    "subtitle": "Billige Kleidung kann unsichtbare Risiken in Fabriken enthalten.",
+    "story": "2013 stürzte das Rana-Plaza-Gebäude bei Dhaka ein. Mehr als 1.100 Menschen starben, viele arbeiteten in Textilfabriken für globale Lieferketten. Der Fall wurde zum Symbol dafür, dass Konsum, Preisdruck und Arbeitsschutz ethisch zusammenhängen.",
+    "background": "Der Einsturz am 24. April 2013 gilt als eine der tödlichsten Katastrophen der Textilindustrie. Vor dem Einsturz waren Risse sichtbar, dennoch kehrten Arbeiter:innen in das Gebäude zurück. Danach entstanden neue Initiativen und Abkommen für Gebäudesicherheit in Bangladesch.",
+    "ethicalProblem": "Wenn Konsument:innen niedrige Preise wollen, Marken schnelle Produktion verlangen und Fabriken unter Druck stehen, tragen Arbeiter:innen oft das höchste Risiko.",
+    "whatWouldBeFair": "Fair wären existenzsichernde Löhne, unabhängige Sicherheitskontrollen, starke Gewerkschaften, transparente Lieferketten und verbindliche Haftung für Auftraggeber.",
+    "stakeholders": ["Textilarbeiter:innen", "Fabrikbesitzer", "globale Marken", "Konsument:innen", "Regierung", "Gewerkschaften"],
+    "values": ["Menschenwürde", "Sicherheit", "globale Gerechtigkeit", "Verantwortung", "Konsumethik"],
+    "perspectives": {
+      "Arbeiter:in": "Ich brauche Einkommen, aber darf nicht gezwungen sein, mein Leben für einen Arbeitsplatz zu riskieren.",
+      "Marke": "Lieferketten sind komplex, aber Preis- und Zeitdruck beeinflussen Sicherheitsbedingungen.",
+      "Konsument:in": "Mein günstiges Produkt hat eine Vorgeschichte, die ich im Laden oft nicht sehe."
+    },
+    "theories": {
+      "consequentialism": "Niedrige Preise und schnelle Produktion bringen kurzfristig Nutzen für Marken und Konsument:innen. Der Einsturz zeigt, dass dieser Nutzen mit einem massiven, konzentrierten Schaden für die Arbeiter:innen erkauft wurde – über 1.100 Tote stehen keinem vergleichbaren Gegenwert gegenüber.",
+      "deontology": "Arbeiter:innen haben ein Recht auf sichere Arbeitsbedingungen, unabhängig davon, wie sehr Kosten- und Zeitdruck der Lieferkette dagegensprechen. Dass sie trotz sichtbarer Risse zur Arbeit zurückkehren mussten, verletzt dieses Grundrecht direkt.",
+      "virtue_duty_ethics": "Verantwortungsbewusste Marken und Fabrikbesitzer hätten aus Fürsorgepflicht die Produktion bei sichtbaren Warnzeichen sofort stoppen müssen – Zivilcourage und Sorgfalt gegenüber den Arbeiter:innen hätten hier Vorrang vor Lieferterminen haben müssen."
+    },
+    "timeline": [
+      {"year": "23. April 2013", "text": "Risse im Gebäude werden sichtbar."},
+      {"year": "24. April 2013", "text": "Rana Plaza stürzt ein."},
+      {"year": "2013+", "text": "Internationale Sicherheitsabkommen und Reformen folgen."}
+    ],
+    "scores": {"harm": 5, "reach": 5, "tech": 1, "political": 4, "personal": 5},
+    "related": ["dubai-migrant-labour", "accra-ewaste", "bhopal-disaster"],
+    "sources": [
+      {"label": "ILO: The Rana Plaza disaster ten years on", "url": "https://webapps.ilo.org/infostories/en-GB/Stories/Country-Focus/rana-plaza.html"},
+      {"label": "ILO / CBSD: International Accord for Health and Safety in the Textile and Garment Industry", "url": "https://cbsd.ilo.org/cbsd_initiatives/international-accord-for-health-and-safety-in-the-textile-and-garment-industry-formerly-known-as-the-accord-on-fire-and-building-safety-in-bangladesh"},
+      {"label": "Human Rights Watch: Decade after Rana Plaza, safety flaws persist", "url": "https://www.hrw.org/news/2023/04/17/decade-after-rana-plaza-safety-flaws-persist"}
+    ],
+    "interactionHint": "Die Lieferketten-Ansicht zeigt, wie Entscheidungen in Europa oder den USA Arbeitsrisiken in Bangladesch beeinflussen.",
+    "trueEventBasis": "Der Einsturz des Rana-Plaza-Gebäudes 2013 nahe Dhaka/Savar löste internationale Reformen zur Gebäudesicherheit in Textillieferketten aus.",
+    "reflectionPrompts": [
+      "Wie weit reicht Verantwortung von Marken und Konsument:innen entlang globaler Lieferketten?",
+      "Was ist ein fairer Preis, wenn billige Produkte auf unsicherer Arbeit beruhen?"
+    ]
+  },
+  {
+    "id": "dubai-migrant-labour",
+    "city": "Dubai / Abu Dhabi",
+    "country": "Vereinigte Arabische Emirate",
+    "coordinates": [25.2048, 55.2708],
+    "category": "arbeit",
+    "theme": "Migration, Arbeit & Hitze",
+    "markerColor": "#fb923c",
+    "shortTitle": "Luxusstadt und migrantische Arbeit",
+    "subtitle": "Wer baut die Zukunftsstadt – und unter welchen Bedingungen?",
+    "story": "Dubai und Abu Dhabi stehen für futuristische Stadtentwicklung. Gleichzeitig beruhen viele Bau-, Service- und Infrastrukturprojekte auf migrantischer Arbeit. Menschenrechtsberichte thematisieren Hitze, lange Arbeitszeiten, Abhängigkeit von Arbeitgebern und begrenzte Rechte.",
+    "background": "In den Golfstaaten arbeiten viele Migrant:innen aus Süd- und Südostasien sowie Afrika. Berichte von Human Rights Watch, Amnesty, Equidem und Medien dokumentieren Risiken wie extreme Hitze, Schulden durch Vermittlungsgebühren, Passentzug und eingeschränkte Rechte.",
+    "ethicalProblem": "Eine Stadt kann modern und reich wirken, während diejenigen, die sie bauen und betreiben, besonders verletzlich sind. Wohlstand und Sichtbarkeit sind ungleich verteilt.",
+    "whatWouldBeFair": "Fair wären wirksame Hitzeschutzregeln, geregelte Arbeitszeiten, Schutz vor Passentzug, Beschwerderechte, faire Löhne und Zugang zu Gewerkschaftsrechten.",
+    "stakeholders": ["Migrantische Arbeiter:innen", "Bauunternehmen", "Regierung", "Investor:innen", "Tourist:innen", "Auftraggeber"],
+    "values": ["Menschenwürde", "Arbeitsschutz", "Migration", "Klimaresilienz", "globale Ungleichheit"],
+    "perspectives": {
+      "Arbeiter:in": "Ich trage Hitze, Risiko und Abhängigkeit, während andere vom Stadtimage profitieren.",
+      "Investor:in": "Großprojekte brauchen Arbeitskräfte und Planungssicherheit.",
+      "Menschenrechtsperspektive": "Arbeitsrechte müssen gerade dort gelten, wo Menschen wirtschaftlich und rechtlich abhängig sind."
+    },
+    "theories": {
+      "consequentialism": "Großprojekte schaffen wirtschaftlichen Nutzen für Investor:innen, Regierung und letztlich auch für migrantische Arbeiter:innen durch Einkommen. Wenn Hitzeschutz und Arbeitsrechte unzureichend bleiben, entstehen aber gesundheitliche Schäden, die diesen Nutzen für die am stärksten Betroffenen deutlich schmälern.",
+      "deontology": "Migrantische Arbeiter:innen haben ein Recht auf Schutz vor lebensgefährlicher Hitze und auf faire Arbeitsbedingungen, unabhängig davon, wie abhängig sie wirtschaftlich oder rechtlich von ihrem Arbeitgeber sind.",
+      "virtue_duty_ethics": "Verantwortungsvolle Investor:innen und Regierungen würden Fürsorge gegenüber den Menschen zeigen, die den sichtbaren Wohlstand der Stadt tatsächlich erarbeiten, statt Sichtbarkeit und Prestige über deren Sicherheit zu stellen."
+    },
+    "timeline": [
+      {"year": "2000er–heute", "text": "Rasanter Ausbau von Infrastruktur, Immobilien und Tourismus in den VAE."},
+      {"year": "2023/2024", "text": "Berichte thematisieren Hitzebelastung und migrantische Arbeitsbedingungen in der Golfregion."}
+    ],
+    "scores": {"harm": 4, "reach": 5, "tech": 1, "political": 5, "personal": 5},
+    "related": ["dhaka-rana-plaza", "cape-town-day-zero", "accra-ewaste"],
+    "sources": [
+      {"label": "UAE MoHRE: The Midday Break / Occupational Heat Stress Prevention", "url": "https://www.mohre.gov.ae/en/guidance-and-awareness-portal-new/the-midday-break"},
+      {"label": "FairSquare: UAE COP28 site workers at critical risk of heat injury", "url": "https://fairsq.org/this-weather-isnt-for-humans/"},
+      {"label": "Human Rights Watch: Gulf States – protect workers from extreme heat", "url": "https://www.hrw.org/news/2025/06/01/gulf-states-protect-workers-extreme-heat"}
+    ],
+    "interactionHint": "Vergleiche die Perspektive einer Arbeiterin mit der eines Investors und einer Regierung.",
+    "trueEventBasis": "Die Golfstaaten und die UAE haben Hitzeschutzregeln wie Midday Breaks; Menschenrechtsorganisationen kritisieren dennoch Risiken für migrantische Outdoor-Arbeit.",
+    "reflectionPrompts": [
+      "Reichen zeitbasierte Arbeitsverbote, wenn Hitze und Luftfeuchte gefährlich bleiben?",
+      "Wer profitiert von futuristischer Stadtentwicklung, und wer trägt die Körperkosten?"
+    ]
+  },
+  {
+    "id": "accra-ewaste",
+    "city": "Accra",
+    "country": "Ghana",
+    "coordinates": [5.6037, -0.187],
+    "category": "ressourcen",
+    "theme": "E-Waste & globale Verantwortung",
+    "markerColor": "#84cc16",
+    "shortTitle": "Digitale Geräte, analoge Schäden",
+    "subtitle": "Elektroschrott verbindet Konsum, Kreislaufwirtschaft, informelle Arbeit und Gesundheit.",
+    "story": "Accra und der Ort Agbogbloshie stehen seit Jahren für die weltweite Debatte über Elektroschrott. Alte Geräte enthalten Wertstoffe, aber ihre informelle Verarbeitung kann Kinder, Arbeiter:innen und Umwelt stark belasten.",
+    "background": "E-Waste entsteht durch kurze Produktzyklen, Reparaturhürden und globale Handelsströme. In Ghana treffen gebrauchte Elektronik, Reparaturökonomie und toxische Reststoffe aufeinander. Der Fall ist nicht nur ein lokales Müllproblem, sondern eine Frage globaler Produktverantwortung.",
+    "ethicalProblem": "Wer ist verantwortlich für Geräte am Ende ihres Lebenszyklus: Hersteller, Konsument:innen, Händler, Exportländer, Importländer oder lokale Recycler?",
+    "whatWouldBeFair": "Fair wäre eine Kreislaufwirtschaft mit langlebigen Geräten, Reparaturrechten, sicherer Rücknahme, Schutzkleidung, Verbot illegaler Exporte und Unterstützung für Menschen, die heute von Recycling leben.",
+    "trueEventBasis": "WHO und Basel-Convention-Materialien dokumentieren Gesundheitsrisiken durch E-Waste und die Rolle von Ghana/Westafrika im Handel mit gebrauchten Elektrogeräten.",
+    "stakeholders": ["informelle Recycler", "Kinder", "Hersteller", "Konsument:innen", "Export- und Importhändler", "Regierungen"],
+    "values": ["Gesundheit", "globale Fairness", "Lebensunterhalt", "Nachhaltigkeit", "Produzentenverantwortung"],
+    "perspectives": {
+      "Recycler:in": "Das Material ist gefährlich, aber es ist auch eine Einkommensquelle. Ein Verbot allein löst mein Lebensproblem nicht.",
+      "Konsument:in": "Ich sehe beim Kauf eines Smartphones nicht, wo es nach der Nutzung landet. Trotzdem bin ich Teil der Kette.",
+      "Hersteller/Politik": "Rücknahme, Reparierbarkeit und sichere Recycling-Infrastruktur kosten Geld, können aber Schäden am Ende der Lieferkette verhindern."
+    },
+    "theories": {
+      "consequentialism": "Informelles Recycling sichert Einkommen für viele Familien, verursacht aber erhebliche Gesundheitsschäden, besonders bei Kindern. Ein Exportverbot ohne Alternativen würde zwar Schäden reduzieren, aber gleichzeitig Lebensgrundlagen zerstören – die Gesamtfolgen hängen stark von begleitenden Maßnahmen ab.",
+      "deontology": "Kinder und Arbeiter:innen haben ein Recht auf Schutz vor toxischen Stoffen, unabhängig davon, wie wirtschaftlich notwendig das informelle Recycling für sie ist. Gleichzeitig haben sie ein Recht, nicht ohne Alternative ihrer Einkommensquelle beraubt zu werden.",
+      "virtue_duty_ethics": "Hersteller, die langlebige, reparierbare Geräte designen und sichere Rücknahme finanzieren, würden Verantwortung für den gesamten Lebenszyklus ihrer Produkte übernehmen, statt sie am Ende der Kette anderen zu überlassen."
+    },
+    "timeline": [
+      {"year": "2000er-heute", "text": "Accra/Agbogbloshie wird international als E-Waste-Hotspot diskutiert."},
+      {"year": "2011", "text": "Basel-Convention-Projekte untersuchen E-Waste-Ströme in Afrika."},
+      {"year": "2021", "text": "WHO veröffentlicht Bericht zu Kindern, digitalen Müllhalden und Gesundheit."}
+    ],
+    "scores": {"harm": 4, "reach": 5, "tech": 3, "political": 4, "personal": 4},
+    "related": ["dhaka-rana-plaza", "bhopal-disaster", "dubai-migrant-labour"],
+    "sources": [
+      {"label": "WHO: Children and digital dumpsites", "url": "https://www.who.int/publications/i/item/9789240023901"},
+      {"label": "Basel Convention: Where are WEEE in Africa? Executive Summary", "url": "https://www.basel.int/Portals/4/Basel%20Convention/docs/pub/WhereAreWeeInAfrica_ExecSummary_en.pdf"},
+      {"label": "Basel Convention: Ghana e-Waste Country Assessment", "url": "https://www.basel.int/Portals/4/Basel%20Convention/docs/eWaste/E-wasteAssessmentGhana.pdf"}
+    ],
+    "interactionHint": "Prüfe, ob Verantwortung beim individuellen Recycling beginnt oder schon beim Design und Verkauf der Geräte.",
+    "reflectionPrompts": [
+      "Wie schützt man Menschen, ohne ihre Einkommensquelle abrupt zu zerstören?",
+      "Sollten Hersteller Rücknahme und sicheres Recycling weltweit finanzieren?"
+    ]
+  },
+  {
+    "id": "bhopal-disaster",
+    "city": "Bhopal",
+    "country": "Indien",
+    "coordinates": [23.2599, 77.4126],
+    "category": "industrie",
+    "theme": "Industrieethik & Verantwortung",
+    "markerColor": "#ef4444",
+    "shortTitle": "Union-Carbide-Gasunglück",
+    "subtitle": "Wenn industrielle Risiken auf arme Communities treffen.",
+    "story": "In der Nacht vom 2. auf den 3. Dezember 1984 trat in Bhopal giftiges Methylisocyanat aus einer Pestizidfabrik von Union Carbide aus. Hunderttausende Menschen waren betroffen. Bis heute steht Bhopal für Industrieethik, Haftung und globale Ungleichheit.",
+    "background": "Das Bhopal-Unglück gilt als eine der schlimmsten Industriekatastrophen der Geschichte. Diskutiert werden Sicherheitsstandards, Unternehmensverantwortung, Entschädigung, langfristige Gesundheitsschäden und Umweltbelastung.",
+    "ethicalProblem": "Wer trägt Verantwortung, wenn ein globaler Konzern in einem ärmeren Land Risiken schafft, die lokale Menschen langfristig tragen?",
+    "whatWouldBeFair": "Fair wären starke Sicherheitsstandards, transparente Risikokommunikation, schnelle Hilfe, langfristige medizinische Versorgung und gerechte Entschädigung.",
+    "stakeholders": ["Anwohner:innen", "Arbeiter:innen", "Union Carbide", "indische Behörden", "Gesundheitswesen", "zukünftige Generationen"],
+    "values": ["Sicherheit", "Verantwortung", "Umweltgerechtigkeit", "Würde", "Haftung"],
+    "perspectives": {
+      "Anwohner:in": "Ich habe das Risiko nicht gewählt, aber trage die gesundheitlichen Folgen.",
+      "Unternehmen": "Industrieproduktion braucht Sicherheitsmanagement und darf Verantwortung nicht auf lokale Communities abwälzen.",
+      "Gerechtigkeitsperspektive": "Katastrophen enden nicht mit dem Ereignis, sondern wirken in Körpern, Böden und Familien weiter."
+    },
+    "theories": {
+      "consequentialism": "Die Pestizidproduktion brachte wirtschaftlichen Nutzen für Unternehmen und Landwirtschaft, doch der Gasaustritt verursachte einen der größten Industrieschäden der Geschichte – tausende Tote und langfristige Gesundheitsfolgen stehen in keinem Verhältnis zum vorherigen Nutzen.",
+      "deontology": "Anwohner:innen haben ein Recht auf Schutz vor Risiken, die sie nicht gewählt haben und nicht kontrollieren konnten. Diese Pflicht des Unternehmens zur Sicherheit besteht unabhängig von Produktionskosten oder Standortvorteilen.",
+      "virtue_duty_ethics": "Ein verantwortungsvolles Unternehmen hätte Sicherheitsstandards nicht nach Standort unterschiedlich streng anlegen dürfen – gleiche Sorgfalt gegenüber allen betroffenen Communities wäre Ausdruck echter Integrität gewesen, statt Verantwortung nach dem Unglück zu verschieben."
+    },
+    "timeline": [
+      {"year": "1984", "text": "Giftgas tritt aus der Anlage aus."},
+      {"year": "1989", "text": "Vergleich über Entschädigungszahlungen wird geschlossen."},
+      {"year": "bis heute", "text": "Debatten über Gesundheit, Umwelt und Verantwortung dauern an."}
+    ],
+    "scores": {"harm": 5, "reach": 5, "tech": 3, "political": 5, "personal": 5},
+    "related": ["fukushima-risk-politics", "accra-ewaste", "dhaka-rana-plaza"],
+    "sources": [
+      {"label": "Supreme Court of India: Bhopal gas tragedy judgement/order 2023 (PDF)", "url": "https://api.sci.gov.in/supremecourt/2010/60172/60172_2010_2_1501_42809_Judgement_14-Mar-2023.pdf"},
+      {"label": "Britannica: Bhopal disaster", "url": "https://www.britannica.com/event/Bhopal-disaster"},
+      {"label": "Amnesty International: Bhopal anniversary and corporate accountability", "url": "https://www.amnesty.org/en/latest/news/2014/12/bhopal-anniversary/"}
+    ],
+    "interactionHint": "Das Verantwortungs-Pingpong zeigt, wie Unternehmen, Staat und Gerichte Verantwortung verschieben können.",
+    "trueEventBasis": "Der Industrieunfall in Bhopal ereignete sich in der Nacht vom 2. auf den 3. Dezember 1984; rechtliche und gesundheitliche Folgen werden bis heute diskutiert.",
+    "reflectionPrompts": [
+      "Wer trägt Verantwortung, wenn Schäden über Jahrzehnte wirken?",
+      "Wie fair sind Entschädigungen, wenn Opfer und Unternehmen sehr unterschiedliche Macht haben?"
+    ]
+  },
+  {
+    "id": "fukushima-risk-politics",
+    "city": "Fukushima",
+    "country": "Japan",
+    "coordinates": [37.7608, 140.4747],
+    "category": "risiko",
+    "theme": "Energie & Risikopolitik",
+    "markerColor": "#f97316",
+    "shortTitle": "Nuklearkatastrophe und Vorsorgeprinzip",
+    "subtitle": "Seltene Risiken können enorme Folgen haben.",
+    "story": "Nach Erdbeben und Tsunami am 11. März 2011 kam es im Kernkraftwerk Fukushima Daiichi zu schweren Reaktorunfällen. Die Katastrophe stellt die Frage, wie Gesellschaften mit sehr unwahrscheinlichen, aber extrem folgenreichen Risiken umgehen sollen.",
+    "background": "Die Fukushima-Daiichi-Katastrophe folgte auf ein starkes Erdbeben und einen Tsunami, die Stromversorgung und Kühlung beschädigten. Die Ereignisse führten weltweit zu Debatten über Energiepolitik, Notfallplanung, Evakuierung und Vertrauen in Risikomodelle.",
+    "ethicalProblem": "Energiepolitik muss Nutzen, Klimaziele, Versorgungssicherheit und Katastrophenrisiken abwägen. Wer entscheidet, welches Restrisiko für wen akzeptabel ist?",
+    "whatWouldBeFair": "Fair wäre eine transparente Risikodebatte, starke Sicherheitskultur, Notfallpläne, Beteiligung betroffener Regionen und Ehrlichkeit über Unsicherheit.",
+    "stakeholders": ["Anwohner:innen", "Evakuierte", "Energieunternehmen", "Regierung", "Atomaufsicht", "zukünftige Generationen"],
+    "values": ["Sicherheit", "Energieversorgung", "Klimaschutz", "Vorsorge", "Transparenz"],
+    "perspectives": {
+      "Anwohner:in": "Ich möchte wissen, welche Risiken ich trage und ob ich im Ernstfall geschützt werde.",
+      "Energiepolitik": "Energieentscheidungen müssen Versorgungssicherheit, Emissionen und Katastrophenrisiken zusammen denken.",
+      "Vorsorgeperspektive": "Gerade seltene Risiken dürfen nicht ignoriert werden, wenn ihre Folgen groß sind."
+    },
+    "theories": {
+      "consequentialism": "Kernenergie bot über Jahrzehnte verlässliche, emissionsarme Energieversorgung. Das seltene, aber katastrophale Unfallrisiko zeigte sich 2011 in vollem Ausmaß – die Frage ist, ob der langfristige Nutzen das kleine, aber potenziell enorme Schadensrisiko aufwiegt.",
+      "deontology": "Anwohner:innen in der Nähe von Hochrisiko-Anlagen haben ein Recht auf ehrliche Information über Risiken und auf wirksame Notfallpläne, unabhängig davon, wie unwahrscheinlich ein Unfall statistisch erscheint.",
+      "virtue_duty_ethics": "Eine vorsorgeorientierte Energiepolitik würde Ehrlichkeit über Unsicherheiten und Restrisiken als Tugend behandeln, statt seltene Risiken kleinzureden, um Akzeptanz für eine Technologie zu sichern."
+    },
+    "timeline": [
+      {"year": "11. März 2011", "text": "Erdbeben und Tsunami treffen Japan."},
+      {"year": "März 2011", "text": "Kühlprobleme und Kernschäden in Fukushima Daiichi."},
+      {"year": "2011+", "text": "Globale Debatten über Kernenergie und Risikopolitik."}
+    ],
+    "scores": {"harm": 5, "reach": 5, "tech": 4, "political": 5, "personal": 5},
+    "related": ["bhopal-disaster", "cape-town-day-zero", "paris-heat-oasis"],
+    "sources": [
+      {"label": "IAEA: The Fukushima Daiichi Accident", "url": "https://www.iaea.org/publications/10962/the-fukushima-daiichi-accident"},
+      {"label": "IAEA: Fukushima Daiichi Status Updates", "url": "https://www.iaea.org/newscenter/focus/fukushima/status-update"},
+      {"label": "IAEA Director General Report PDF: Fukushima Daiichi Accident", "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf"}
+    ],
+    "interactionHint": "Nutze den Risiko-Zeitstrahl und markiere, wo Vorsorge stärker hätte sein müssen.",
+    "trueEventBasis": "Der Unfall in Fukushima Daiichi begann am 11. März 2011 nach Erdbeben und Tsunami; internationale Berichte analysieren Ursachen und Folgen.",
+    "reflectionPrompts": [
+      "Wer entscheidet über akzeptables Restrisiko?",
+      "Wie transparent muss Hochrisiko-Technologie über unwahrscheinliche, aber katastrophale Folgen informieren?"
+    ]
+  },
+  {
+    "id": "rio-olympics-displacement",
+    "city": "Rio de Janeiro",
+    "country": "Brasilien",
+    "coordinates": [-22.9068, -43.1729],
+    "category": "stadt",
+    "theme": "Mega-Events & Verdrängung",
+    "markerColor": "#fbbf24",
+    "shortTitle": "Olympia, Stadtentwicklung und Vertreibung",
+    "subtitle": "Wenn internationale Aufmerksamkeit lokale Wohnrechte verdrängt.",
+    "story": "Vor den Olympischen Spielen 2016 wurden in Rio de Janeiro Stadtentwicklungsprojekte vorangetrieben. Besonders Vila Autódromo wurde international bekannt: Viele Bewohner:innen wurden verdrängt oder standen unter starkem Druck, ihre Häuser zu verlassen.",
+    "background": "Mega-Events wie Olympische Spiele werden oft mit Infrastruktur und Modernisierung begründet. In Rio kritisierten Bewohner:innen und Menschenrechtsgruppen, dass Wohnrechte und Mitbestimmung zugunsten von Event- und Immobilieninteressen geschwächt wurden.",
+    "ethicalProblem": "Darf eine Stadt Menschen verdrängen, um international attraktiv, modern und investitionsfreundlich zu wirken?",
+    "whatWouldBeFair": "Fair wäre echte Beteiligung, Schutz vor Zwangsräumung, angemessene Entschädigung und Stadtentwicklung, die bestehende Communities nicht zerstört.",
+    "stakeholders": ["Bewohner:innen", "Stadtverwaltung", "Olympia-Organisatoren", "Immobilienentwickler", "Tourist:innen", "Medien"],
+    "values": ["Wohnrecht", "Mitbestimmung", "Entwicklung", "Prestige", "soziale Gerechtigkeit"],
+    "perspectives": {
+      "Bewohner:in": "Mein Zuhause ist mehr als ein Grundstück in einem Entwicklungsplan.",
+      "Stadtverwaltung": "Mega-Events können Investitionen und Infrastruktur ermöglichen.",
+      "Menschenrechtsperspektive": "Entwicklung darf nicht bedeuten, dass arme Communities unsichtbar gemacht werden."
+    },
+    "theories": {
+      "consequentialism": "Olympische Spiele können Infrastruktur, internationale Aufmerksamkeit und wirtschaftliche Impulse bringen. Wenn dieser Nutzen aber durch Verdrängung ganzer Communities wie Vila Autódromo erkauft wird, tragen wenige einen sehr konzentrierten Schaden für einen diffusen, oft überschätzten gesamtstädtischen Nutzen.",
+      "deontology": "Bewohner:innen haben ein Recht auf ihr Zuhause und auf Mitbestimmung bei Stadtentwicklungsprojekten, die sie betreffen. Dieses Recht darf nicht dem Prestige oder den Investitionsinteressen eines Mega-Events untergeordnet werden.",
+      "virtue_duty_ethics": "Eine Stadtverwaltung mit echter Integrität würde Communities vor Verdrängung schützen und Beteiligung ernst nehmen, statt Entwicklung als Vorwand für die Verdrängung unbequemer, einkommensschwacher Bevölkerungsgruppen zu nutzen."
+    },
+    "timeline": [
+      {"year": "vor 2016", "text": "Olympia-Vorbereitungen und Stadtentwicklungsprojekte intensivieren sich."},
+      {"year": "2016", "text": "Olympische Spiele finden in Rio statt."},
+      {"year": "danach", "text": "Debatten über Vermächtnis, Kosten und soziale Folgen halten an."}
+    ],
+    "scores": {"harm": 4, "reach": 4, "tech": 1, "political": 5, "personal": 5},
+    "related": ["barcelona-tourism-housing", "lagos-makoko", "venice-overtourism"],
+    "sources": [
+      {"label": "Amnesty International: The dark side of Rio 2016 – Vila Autódromo", "url": "https://www.amnesty.org/en/latest/news/2016/05/the-dark-side-of-rio-2016-20-families-win-fight-to-stay-in-their-homes-against-all-odds/"},
+      {"label": "TIME: Favela residents and Olympic evictions", "url": "https://time.com/4143887/rio-de-janeiro-olympics-favelas-eviction/"},
+      {"label": "Amnesty International: Rio 2016 Olympic Games human rights legacy", "url": "https://www.amnesty.org/en/latest/news/2016/08/brazil-olympic-legacy-a-legacy-of-human-rights-violations/"}
+    ],
+    "interactionHint": "Der Olympia-Modus zeigt, was passiert, wenn Prestige und Infrastruktur über Wohnrechte gestellt werden.",
+    "trueEventBasis": "Im Umfeld der Olympischen Spiele 2016 wurden Räumungen und Umsiedlungen in Rio, besonders in Vila Autódromo, international kritisiert.",
+    "reflectionPrompts": [
+      "Wer profitiert von Mega-Events und wer trägt soziale Kosten?",
+      "Wie müsste Beteiligung aussehen, bevor Stadtumbau legitim ist?"
+    ]
+  },
+  {
+    "id": "lagos-makoko",
+    "city": "Lagos",
+    "country": "Nigeria",
+    "coordinates": [6.5244, 3.3792],
+    "category": "stadt",
+    "theme": "Informelle Stadt & Vertreibung",
+    "markerColor": "#fbbf24",
+    "shortTitle": "Makoko und informelle Infrastruktur",
+    "subtitle": "Wer gilt als Teil der Stadt – und wer als Problem?",
+    "story": "Makoko in Lagos ist eine informelle, teils auf Wasser gebaute Community. Räumungen und Abrisse zeigen einen Konflikt zwischen Stadtentwicklung, Sicherheit, Immobilieninteressen und dem Recht auf Wohnen.",
+    "background": "Berichte beschreiben wiederkehrende Räumungen in Lagos, darunter in wasser- und küstennahen informellen Siedlungen. Behörden verweisen häufig auf Sicherheit, Illegalität oder Infrastruktur; Bewohner:innen kritisieren fehlende Alternativen und mangelnde Beteiligung.",
+    "ethicalProblem": "Informelle Siedlungen lösen reale Infrastrukturprobleme, werden aber oft als Störung behandelt. Wer kein formelles Eigentum hat, verliert leichter Schutz und Stimme.",
+    "whatWouldBeFair": "Fair wäre partizipative Stadtplanung, Aufwertung statt Verdrängung, sichere Infrastruktur und keine Räumungen ohne Alternativen.",
+    "stakeholders": ["Bewohner:innen", "Fischer:innen", "Stadtregierung", "Immobilienentwickler", "Kinder", "NGOs"],
+    "values": ["Wohnrecht", "Sicherheit", "Entwicklung", "Mitbestimmung", "Würde"],
+    "perspectives": {
+      "Bewohner:in": "Ich lebe und arbeite hier. Wenn mein Haus abgerissen wird, verliere ich mehr als ein Dach.",
+      "Stadtregierung": "Wir müssen Infrastruktur, Sicherheit und Stadtentwicklung organisieren.",
+      "NGO-Perspektive": "Ohne Alternativen werden Räumungen zu Menschenrechtsverletzungen."
+    },
+    "theories": {
+      "consequentialism": "Räumungen könnten kurzfristig Sicherheits- oder Infrastrukturziele der Stadt erfüllen, verursachen aber ohne Alternativen erheblichen Schaden: Wohnungsverlust, zerstörte Lebensgrundlagen und soziale Instabilität für tausende Menschen – ein Schaden, der den behaupteten Nutzen meist übersteigt.",
+      "deontology": "Bewohner:innen haben ein Recht auf Wohnen und auf Beteiligung an Entscheidungen, die ihr Zuhause betreffen, unabhängig davon, ob sie formelles Eigentum besitzen. Räumung ohne Alternative verletzt dieses Recht unmittelbar.",
+      "virtue_duty_ethics": "Eine verantwortungsvolle Stadtregierung würde Aufwertung und Einbindung der Bewohner:innen suchen, statt Menschen ohne formellen Status als Problem statt als Teil der Stadt zu behandeln."
+    },
+    "timeline": [
+      {"year": "2010er–2020er", "text": "Wiederholte Räumungen und Debatten über informelle Siedlungen in Lagos."},
+      {"year": "2025/2026", "text": "Neue Berichte beschreiben Abrisse und Verdrängung in Makoko."}
+    ],
+    "scores": {"harm": 4, "reach": 4, "tech": 1, "political": 5, "personal": 5},
+    "related": ["rio-olympics-displacement", "flint-water-crisis", "barcelona-tourism-housing"],
+    "sources": [
+      {"label": "Amnesty International: Nigeria – forced evictions in Makoko", "url": "https://www.amnesty.org/en/documents/AFR44/001/2006/en/"},
+      {"label": "Associated Press: Mass evictions in Lagos displace thousands", "url": "https://apnews.com/article/ad03a4ff0c91906255803ba2fb2ae8fe"},
+      {"label": "The Guardian: Makoko demolitions destroying homes and lives", "url": "https://www.theguardian.com/global-development/2026/jan/26/lagos-waterfront-demolition-makoko-displacement"}
+    ],
+    "interactionHint": "Im Stadtentwicklungs-Slider siehst du den Unterschied zwischen Räumung, Aufwertung und Beteiligung.",
+    "trueEventBasis": "Makoko ist seit Jahren von Räumungs- und Infrastrukturkonflikten betroffen; neuere Berichte schildern weitere massive Abrisse und Verdrängung.",
+    "reflectionPrompts": [
+      "Wer entscheidet, ob eine informelle Siedlung als Problem oder als Stadtteil gilt?",
+      "Kann Sicherheit ein Argument für Räumung sein, wenn keine faire Alternative angeboten wird?"
+    ]
+  }
+]

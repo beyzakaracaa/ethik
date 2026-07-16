@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EthikAtlas – Interaktive Weltkarte globaler Ethik-Dilemmata</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="intro-active">
+  <section class="intro-screen" id="introScreen" aria-label="Spielintro" role="button" tabindex="0">
+    <div class="intro-logo" aria-hidden="true">
+      <span>ED</span>
+    </div>
+    <h1>Ethik Dilemma</h1>
+  </section>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">ED</div>
+        <div>
+          <p class="eyebrow">Interaktive Ethik-Weltkarte</p>
+          <h1>EthikAtlas</h1>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="status-pill" id="totalCasesPill">21 Fälle</span>
+        <span class="status-pill subtle">kuratiert · belegt · interaktiv</span>
+        <button id="themeToggle" class="ghost theme-toggle" type="button" aria-pressed="false">Dunkelmodus</button>
+        <button id="mapOnlyBtn" class="ghost" type="button">Karte wählen</button>
+        <button id="aboutBtn" class="ghost">Projektidee</button>
+        <button id="sourcesBtn" class="ghost">Quellen</button>
+      </div>
+    </header>
+
+    <main class="workspace" aria-label="EthikAtlas Arbeitsfläche">
+      <aside class="left-panel" aria-label="Navigation und Filter">
+        <section class="project-card">
+          <div class="card-label">Artefakt</div>
+          <h2>Wähle eine Stadt und lies das Dilemma wie eine kleine Entdeckungsreise.</h2>
+          <p>Die Karte bleibt kompakt, damit mehr Platz für Story, Rollen, Fragen und Quellen bleibt.</p>
+        </section>
+
+        <section class="control-card">
+          <label for="searchInput">Suchen</label>
+          <input id="searchInput" type="search" autocomplete="off" placeholder="Stadt, Thema oder Wert" />
+
+          <label for="categoryFilter">Ethik-Linse</label>
+          <select id="categoryFilter">
+            <option value="all">Alle Themen</option>
+            <option value="ki_bias">KI-Bias & Arbeit</option>
+            <option value="ueberwachung">Überwachung</option>
+            <option value="datenschutz">Datenschutz</option>
+            <option value="smart_city">Smart City</option>
+            <option value="ressourcen">Ressourcen & Klima</option>
+            <option value="stadt">Stadtentwicklung</option>
+            <option value="arbeit">Arbeit & Migration</option>
+            <option value="mobilitaet">Mobilität</option>
+            <option value="industrie">Industrieethik</option>
+            <option value="risiko">Risikopolitik</option>
+          </select>
+        </section>
+
+        <section class="city-card">
+          <div class="section-heading">
+            <h3>Städte</h3>
+            <span id="caseCount">0</span>
+          </div>
+          <div id="caseList" class="case-list" role="listbox" aria-label="Stadtfälle"></div>
+        </section>
+      </aside>
+
+      <section class="map-panel" aria-label="Interaktive Weltkarte">
+        <div class="map-header">
+          <div>
+            <p class="eyebrow">Weltkarte</p>
+            <h2 id="mapTitle">Globale Ethikfälle auf einen Blick</h2>
+          </div>
+          <div class="map-hints">
+            <span>kompakte Karte</span>
+            <span>mehr Lesefläche</span>
+            <span>Pins anklickbar</span>
+          </div>
+        </div>
+
+        <div class="world-map" id="worldMap">
+          <img class="world-map-img" src="world-map.svg" alt="Detaillierte Weltkarte mit Küstenlinien" draggable="false" />
+          <div class="pin-layer" id="pinLayer" aria-label="Stadt-Pins"></div>
+        </div>
+
+        <div class="map-footer">
+          <div id="legend" class="map-legend"></div>
+          <div class="map-status" id="mapStatus">Wähle einen Pin oder eine Stadt links aus.</div>
+        </div>
+      </section>
+
+      <aside class="right-panel" id="dossierPanel" aria-label="Stadt-Dossier">
+        <div class="empty-state" id="emptyState">
+          <div class="empty-icon">◎</div>
+          <h2>Wähle eine Stadt</h2>
+          <p>Dann erscheint hier ein großes, gut lesbares Dossier. Mit dem Lesemodus bekommt der Infoteil noch mehr Platz.</p>
+        </div>
+        <article id="dossier" class="dossier hidden"></article>
+      </aside>
+    </main>
+  </div>
+
+  <dialog id="aboutDialog" class="modal">
+    <button class="close" data-close="aboutDialog" aria-label="Projektidee schließen">×</button>
+    <h2>Projektidee</h2>
+    <p>Der EthikAtlas ist ein digitales Lernartefakt: Nutzer:innen erkunden reale ethische Konflikte über eine interaktive Weltkarte. Die Anwendung soll nicht wie ein Lexikon wirken, sondern wie eine visuelle Erkundung globaler Dilemmata.</p>
+    <p>Der Ethik-Assistent ist bewusst quellengebunden. Er verarbeitet nur die kuratierten Informationen aus dem ausgewählten Stadt-Dossier und ergänzt keine externen Fakten.</p>
+  </dialog>
+
+  <dialog id="sourcesDialog" class="modal wide">
+    <button class="close" data-close="sourcesDialog" aria-label="Quellen schließen">×</button>
+    <h2>Quellenübersicht</h2>
+    <p>Alle Fälle beruhen auf kuratierten Quellen. Die Links erscheinen zusätzlich direkt im jeweiligen Stadt-Dossier.</p>
+    <div id="allSources" class="source-index"></div>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
